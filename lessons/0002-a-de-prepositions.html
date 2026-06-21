@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lição 0002 — à e de: as duas preposições que sustentam tudo</title>
+<style>
+  :root{
+    --ink:#2b2724; --paper:#fbf7ef; --accent:#9a3b2e; --accent2:#2e5d63;
+    --rule:#d9cfc0; --soft:#6f675e; --good:#3f7d4e; --bad:#9a3b2e; --gold:#a8762e;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--paper); color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    line-height:1.62; margin:0; padding:3rem 1.2rem 5rem}
+  .wrap{max-width:42rem; margin:0 auto}
+  .kicker{font-size:.72rem; text-transform:uppercase; letter-spacing:.14em; color:var(--accent); margin:0 0 .4rem}
+  h1{font-size:1.95rem; font-weight:600; letter-spacing:-.015em; line-height:1.12; margin:0 0 .5rem}
+  .why{color:var(--soft); font-style:italic; margin:0 0 2.2rem; font-size:1.02rem}
+  h2{font-size:1.26rem; font-weight:600; margin:2.6rem 0 .7rem; letter-spacing:-.01em}
+  p{margin:.7rem 0}
+  .fr{font-weight:600}
+  .trig{font-family:ui-monospace,Menlo,monospace; background:#f0e9dc; padding:.05rem .35rem; border-radius:3px; font-size:.85em}
+  .ipa{color:var(--accent2); font-style:italic}
+  blockquote{margin:1.2rem 0; padding:.2rem 0 .2rem 1.1rem; border-left:3px solid var(--accent2); font-style:italic; color:#4a443d}
+  a{color:var(--accent)}
+  sup a{text-decoration:none}
+  table{width:100%; border-collapse:collapse; margin:.6rem 0 1rem; font-size:.95rem}
+  th,td{text-align:left; padding:.45rem .6rem; border-bottom:1px solid var(--rule); vertical-align:top}
+  th{font-size:.72rem; text-transform:uppercase; letter-spacing:.07em; color:var(--soft); font-weight:600}
+  .two{display:grid; grid-template-columns:1fr 1fr; gap:.8rem; margin:1.3rem 0}
+  .box{background:#fff; border:1px solid var(--rule); border-radius:5px; padding:1rem 1.1rem}
+  .box.aa{border-top:4px solid var(--accent2)}
+  .box.dd{border-top:4px solid var(--gold)}
+  .box h3{margin:.1rem 0 .5rem; font-size:1.7rem}
+  .box.aa h3{color:var(--accent2)} .box.dd h3{color:var(--gold)}
+  .box ul{margin:.4rem 0 0; padding-left:1.1rem; font-size:.9rem} .box li{margin:.3rem 0}
+  @media(max-width:560px){.two{grid-template-columns:1fr}}
+  .step{display:flex; gap:.7rem; align-items:flex-start; background:#fff; border:1px solid var(--rule); border-radius:5px; padding:.8rem 1rem; margin:.7rem 0}
+  .step .n{flex:0 0 auto; width:1.7rem; height:1.7rem; border-radius:50%; background:var(--accent2); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:600; font-size:.95rem}
+  .step div{font-size:.95rem}
+  .pull{background:#fff; border:1px solid var(--rule); border-left:4px solid var(--accent); padding:1rem 1.2rem; border-radius:3px; margin:1.4rem 0}
+  .eq{font-family:ui-monospace,Menlo,monospace; background:#f0e9dc; border-radius:5px; padding:.8rem 1rem; margin:1rem 0; font-size:1.02rem; text-align:center}
+  .quiz{background:#fff; border:1px solid var(--rule); border-radius:5px; padding:1.1rem 1.2rem; margin:1.3rem 0}
+  .quiz .q{font-weight:600; margin:0 0 .8rem}
+  .opt{display:block; width:100%; text-align:left; font:inherit; cursor:pointer; background:var(--paper);
+       border:1px solid var(--rule); border-radius:4px; padding:.55rem .8rem; margin:.4rem 0; transition:.15s}
+  .opt:hover{border-color:var(--accent2)}
+  .opt.correct{background:#eaf3ec; border-color:var(--good); color:var(--good); font-weight:600}
+  .opt.wrong{background:#f6ebe9; border-color:var(--bad); color:var(--bad)}
+  .fb{font-size:.92rem; margin:.6rem 0 0; min-height:1.1rem; color:var(--soft)}
+  .fb.show{color:var(--ink)}
+  .progress{font-size:.78rem; color:var(--soft); text-transform:uppercase; letter-spacing:.08em; margin-top:.4rem}
+  .src{background:#f3ede2; border-radius:5px; padding:1rem 1.2rem; margin:2.2rem 0; font-size:.95rem}
+  .src b{color:var(--accent)}
+  footer{margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); font-size:.88rem; color:var(--soft)}
+  .refs{font-size:.8rem; color:var(--soft); margin-top:2rem}
+  .refs li{margin:.25rem 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Lição 0002 · O chão que sustenta os pronomes (Lição 0003)</p>
+  <h1>à e de — as duas preposições que sustentam tudo</h1>
+  <p class="why">Você pediu uma lição de preposição pra entender melhor as três portas dos pronomes — e tinha tanta razão que viramos a ordem: ela é pré-requisito, então vem primeiro. A <a href="0003-en-y-le-la-les.html">Lição 0003</a> vai te dizer "ache a preposição"; <em>esta</em> aqui te mostra o que essa preposição é, de onde vem e por que o verbo escolhe uma e não outra. Quase tudo no francês passa por duas: <span class="fr">à</span> e <span class="fr">de</span>. Dominou essas duas, dominou o esqueleto da língua — e ainda sai sabendo dizer de quais países você vem e pra quais vai. 🇧🇷→🇫🇷</p>
+
+  <h2>Primeiro: o que é uma preposição, de verdade</h2>
+  <p>Esquece a definição de gramática. Uma preposição é uma <strong>etiqueta de relação</strong>: ela diz <em>como</em> uma coisa se liga à outra. Em português você já faz isso sem pensar — <em>vou <strong>a</strong> Paris, gosto <strong>de</strong> vinho, falo <strong>com</strong> ela</em>. O francês tem as mesmas etiquetas; o problema nunca é o conceito, é que <strong>a etiqueta francesa nem sempre é a mesma que a portuguesa</strong>. É aí que você escorrega — e é isso que esta lição conserta.</p>
+  <p>E entre todas elas, duas fazem 80% do trabalho. Pensa nelas como dois sentidos opostos:</p>
+
+  <div class="two">
+    <div class="box aa">
+      <h3>à</h3>
+      <p style="margin:.1rem 0 .3rem"><strong>seta pra fora →</strong> destino, alvo, ponto de chegada</p>
+      <ul>
+        <li>destino: <span class="fr">je vais <u>à</u> Paris</span></li>
+        <li>"para quem": <span class="fr">je parle <u>à</u> Marie</span> (falo <strong>com/para</strong> Marie)</li>
+        <li>ponto no tempo: <span class="fr"><u>à</u> midi</span> (ao meio-dia)</li>
+        <li>traço/uso: <span class="fr">une glace <u>à</u> la vanille</span></li>
+      </ul>
+    </div>
+    <div class="box dd">
+      <h3>de</h3>
+      <p style="margin:.1rem 0 .3rem"><strong>seta pra dentro ←</strong> origem, posse, conteúdo</p>
+      <ul>
+        <li>origem: <span class="fr">je viens <u>du</u> Brésil</span></li>
+        <li>posse: <span class="fr">la voiture <u>de</u> mon père</span></li>
+        <li>conteúdo/quantidade: <span class="fr">une bouteille <u>de</u> vin</span></li>
+        <li>assunto: <span class="fr">on parle <u>de</u> politique</span></li>
+      </ul>
+    </div>
+  </div>
+  <blockquote><span class="fr">à</span> aponta <em>pra frente</em> (aonde vou, pra quem dou). <span class="fr">de</span> aponta <em>pra trás</em> (de onde venho, de quem é, do que é feito). Quase toda escolha cabe nessa bússola.</blockquote>
+
+  <h2>A contração — o detalhe que trava todo mundo</h2>
+  <p>Aqui está a parte mecânica que ninguém te explica direito. Quando <span class="fr">à</span> ou <span class="fr">de</span> esbarram no artigo masculino <span class="fr">le</span> ou no plural <span class="fr">les</span>, eles <strong>obrigatoriamente se fundem</strong>. Não é opcional, não é estilo — « à le » e « de le » simplesmente <em>não existem</em> em francês.</p>
+  <div class="eq">
+    à + le = <strong>au</strong> &nbsp;·&nbsp; à + les = <strong>aux</strong><br>
+    de + le = <strong>du</strong> &nbsp;·&nbsp; de + les = <strong>des</strong>
+  </div>
+  <p>Com <span class="fr">la</span> e <span class="fr">l'</span> não funde nada: <span class="fr">à la</span>, <span class="fr">de la</span>, <span class="fr">à l'</span>, <span class="fr">de l'</span> ficam inteiros. Só o masculino e o plural contraem.</p>
+  <div class="pull">
+    <strong>O clique que prepara a Lição 0003:</strong> aquele <span class="fr">du</span> vin, <span class="fr">de la</span> bière, <span class="fr">des</span> frites — o famoso "partitivo" — não é uma criatura nova. É só <span class="fr">de</span> + artigo. Por isso, quando você troca por pronome, ele cai na porta do <span class="trig">de</span> → <span class="fr">en</span>. O <span class="fr">en</span> nunca foi mágica: é o <span class="trig">de</span> escondido lá dentro voltando à tona. Mesma coisa com <span class="fr">y</span> e o mundo do <span class="trig">à</span>.</p>
+  </div>
+
+  <h2>Onde você mora, de onde vem, pra onde vai — a regra dos países</h2>
+  <p>Essa daqui é ouro puro pra sua viagem, e é 100% governada por <span class="fr">à</span>/<span class="fr">de</span> + gênero do lugar. Três perguntas, três respostas:</p>
+  <table>
+    <tr><th>Tipo de lugar</th><th>"em / para" (à)</th><th>"de / vindo de" (de)</th></tr>
+    <tr><td>cidade</td><td class="fr">à Paris, à Munich</td><td class="fr">de Paris</td></tr>
+    <tr><td>país feminino (-e)</td><td class="fr">en France, en Suisse, en Allemagne</td><td class="fr">de France</td></tr>
+    <tr><td>país masculino</td><td class="fr">au Portugal, au Brésil</td><td class="fr">du Portugal, du Brésil</td></tr>
+    <tr><td>país plural</td><td class="fr">aux États-Unis</td><td class="fr">des États-Unis</td></tr>
+  </table>
+  <p>Repara que <span class="fr">au</span> = à+le e <span class="fr">du</span> = de+le, <span class="fr">aux/des</span> = à/de+les — é a contração da seção anterior reaparecendo. A única novidade é <span class="fr">en</span> para país feminino (em vez de "à la"). Quase todo país terminado em <strong>-e</strong> é feminino (la France, la Suisse, l'Allemagne, l'Italie) — exceção clássica: <em>le Mexique</em>.</p>
+  <div class="pull">
+    <strong>Seu roteiro, dito em francês:</strong> « Je suis <span class="fr">du Brésil</span>. En septembre je vais <span class="fr">au Portugal</span>, puis <span class="fr">en Suisse</span> et <span class="fr">en Allemagne</span> — <span class="fr">à Munich</span>, pour l'Oktoberfest — et je finis <span class="fr">en France</span>, <span class="fr">à Paris</span>. » Treine essa frase em voz alta; ela sozinha já exercita as quatro formas.
+  </div>
+
+  <h2>Como o verbo "escolhe" uma preposição — a régence</h2>
+  <p>Na <a href="0003-en-y-le-la-les.html">Lição 0003</a> você vai ver que o pronome copia a preposição do verbo. Mas <em>quem</em> dá a preposição pro verbo? Ninguém — ela vem <strong>colada de fábrica</strong>. Cada verbo nasce com sua regência, e você decora o par junto, igualzinho ao português:</p>
+  <div class="step"><span class="n">1</span><div><strong>Verbos de objeto direto (sem etiqueta):</strong> <span class="fr">voir, connaître, aimer, regarder</span>. <span class="fr">Je vois la tour.</span> Nada entre o verbo e o objeto → pronome <span class="fr">le/la/les</span>.</div></div>
+  <div class="step"><span class="n">2</span><div><strong>Verbos que pedem <span class="trig">à</span>:</strong> <span class="fr">penser à, jouer à, répondre à, téléphoner à</span>. → coisa/lugar vira <span class="fr">y</span>.</div></div>
+  <div class="step"><span class="n">3</span><div><strong>Verbos que pedem <span class="trig">de</span>:</strong> <span class="fr">parler de, avoir besoin de, profiter de, rêver de</span>. → coisa vira <span class="fr">en</span>.</div></div>
+
+  <h2>🇧🇷 A pegadinha que vai te pegar</h2>
+  <p>Aqui está o perigo de ser brasileiro: você tem a <em>intuição</em> da preposição — mas é a intuição <strong>portuguesa</strong>, e o francês discorda em pontos-chave. Decore esses descasamentos como se fossem palavras novas:</p>
+  <table>
+    <tr><th>Francês</th><th>Português</th><th>A cilada</th></tr>
+    <tr><td class="fr">penser <span class="trig">à</span></td><td>pensar <strong>em</strong></td><td>nem "de", nem "em" — é <span class="trig">à</span></td></tr>
+    <tr><td class="fr">jouer <span class="trig">à</span> (un sport)</td><td>jogar (futebol)</td><td>PT não usa preposição, FR exige <span class="trig">à</span></td></tr>
+    <tr><td class="fr">téléphoner <span class="trig">à</span> qqn</td><td>telefonar <strong>para</strong> alguém</td><td>"à" cobre o nosso "para"</td></tr>
+    <tr><td class="fr">profiter <span class="trig">de</span></td><td>aproveitar ∅</td><td>PT direto, FR exige <span class="trig">de</span></td></tr>
+    <tr><td class="fr">attendre ∅</td><td>esperar <strong>por</strong></td><td>FR é direto, PT põe "por"</td></tr>
+  </table>
+  <blockquote>Moral: não traduza a preposição. Aprenda o verbo francês <strong>com a etiqueta colada</strong> — « penser-à », « profiter-de » — como se fosse uma palavra só. Aí o pronome (Lição 0002) sai automático.</blockquote>
+
+  <h2>Teste a bússola</h2>
+  <p>Seis checagens. Pergunte sempre: <em>é seta pra fora (à) ou pra dentro (de)? E precisa contrair?</em></p>
+  <div class="quiz" id="quiz"></div>
+
+  <div class="src">
+    <b>Fonte primária para ler:</b>
+    <a href="https://www.lawlessfrench.com/grammar/de-vs-a/" target="_blank">Lawless French — À vs De</a> (a comparação mais limpa das duas), e
+    <a href="https://www.lawlessfrench.com/grammar/prepositions-with-geographical-names/" target="_blank">Prepositions with geographical names</a> (a regra dos países, com a tabela à/en/au/aux).<br>
+    <span style="font-size:.85rem;color:var(--soft)">Ouça no <a href="https://www.youtube.com/@EasyFrench" target="_blank">Easy French</a>: nas entrevistas de rua, conte quantas vezes aparece « au », « du », « en France ». Vão estar em quase toda frase.</span>
+  </div>
+
+  <ol class="refs" id="r-list">
+    <li id="r1"><a href="https://www.lawlessfrench.com/grammar/de-vs-a/" target="_blank">Lawless French — À vs De</a>: à marca destino/atribuição, de marca origem/posse/conteúdo; contrações obrigatórias au/aux/du/des.</li>
+    <li id="r2"><a href="https://www.lawlessfrench.com/grammar/prepositions-with-geographical-names/" target="_blank">Lawless French — Geographical names</a>: à+cidade, en+país feminino, au+país masculino, aux+país plural; de/du/des para origem.</li>
+  </ol>
+
+  <footer>
+    <strong>Isso é o chão da 0002.</strong> Quando quiser, a gente sobe de novo: treino misto de regência (escolher a porta na velocidade), ou seguimos pro <span class="fr">imparfait vs passé composé</span> — seu instinto já está certo, falta deixar consciente. É só falar.<br><br>
+    Ancorada na sua <a href="../MISSION.md">missão</a> · puxa o cartão de <a href="../reference/object-pronouns.html">pronomes</a> · prepara a <a href="0003-en-y-le-la-les.html">Lição 0003</a> · anterior: <a href="0001-the-disappearing-ne.html">o ne que some</a>.
+  </footer>
+</div>
+
+<script>
+const QUESTIONS = [
+  {
+    q: "« Je viens ___ Portugal. » (origem, Portugal é masculino)",
+    opts: ["de Portugal", "du Portugal", "au Portugal", "en Portugal"],
+    correct: 1,
+    fb: "Origem → de. Portugal é masculino → de+le = du. « Je viens du Portugal. »"
+  },
+  {
+    q: "« En septembre je vais ___ France. » (destino, France é feminino)",
+    opts: ["à France", "au France", "en France", "de France"],
+    correct: 2,
+    fb: "País feminino + destino → en. « Je vais en France. » (à la France não se usa para países.)"
+  },
+  {
+    q: "« Je vais ___ Munich pour l'Oktoberfest. » (Munich é cidade)",
+    opts: ["à Munich", "en Munich", "au Munich", "de Munich"],
+    correct: 0,
+    fb: "Cidade → à, sem contração nem gênero. « à Munich », « à Paris », « à Lisbonne »."
+  },
+  {
+    q: "« Tu penses ___ ton voyage ? » (o verbo é penser ___)",
+    opts: ["penser de", "penser à", "penser ∅", "penser en"],
+    correct: 1,
+    fb: "penser pede à (não 'em' como o português!). Por isso o pronome é y: « j'y pense »."
+  },
+  {
+    q: "« une bouteille ___ vin » (conteúdo de um recipiente)",
+    opts: ["à vin", "au vin", "de vin", "du vin"],
+    correct: 2,
+    fb: "Conteúdo/quantidade → de. « une bouteille de vin. » (Aqui é 'de' puro: quantidade não leva artigo.)"
+  },
+  {
+    q: "« Je parle ___ serveur. » (falar PARA o garçom — serveur é masculino)",
+    opts: ["à le serveur", "au serveur", "du serveur", "le serveur"],
+    correct: 1,
+    fb: "parler à alguém + masculino → à+le = au (obrigatório!). « Je parle au serveur. » 'à le' não existe."
+  }
+];
+const quiz = document.getElementById('quiz');
+let done = 0;
+QUESTIONS.forEach((item, qi) => {
+  const block = document.createElement('div');
+  const qp = document.createElement('p'); qp.className='q'; qp.textContent=(qi+1)+'. '+item.q; block.appendChild(qp);
+  const fb = document.createElement('p'); fb.className='fb';
+  item.opts.forEach((opt, oi) => {
+    const b = document.createElement('button'); b.className='opt'; b.textContent=opt;
+    b.onclick = () => {
+      if (b.dataset.locked) return;
+      Array.from(block.querySelectorAll('.opt')).forEach(x=>x.dataset.locked='1');
+      if (oi === item.correct){ b.classList.add('correct'); fb.textContent='✓ '+item.fb; }
+      else { b.classList.add('wrong'); block.querySelectorAll('.opt')[item.correct].classList.add('correct'); fb.textContent='✗ '+item.fb; }
+      fb.classList.add('show'); done++; tick();
+    };
+    block.appendChild(b);
+  });
+  block.appendChild(fb); quiz.appendChild(block);
+});
+const prog = document.createElement('p'); prog.className='progress'; quiz.appendChild(prog);
+function tick(){ prog.textContent = done<QUESTIONS.length ? (done+' / '+QUESTIONS.length+' respondidas') : 'Pronto. Bússola calibrada: à = pra fora, de = pra dentro, e os dois contraem com le/les.'; }
+tick();
+</script>
+</body>
+</html>

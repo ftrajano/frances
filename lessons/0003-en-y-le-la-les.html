@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lição 0003 — Siga a preposição (en · y · le/la/les)</title>
+<style>
+  :root{
+    --ink:#2b2724; --paper:#fbf7ef; --accent:#9a3b2e; --accent2:#2e5d63;
+    --rule:#d9cfc0; --soft:#6f675e; --good:#3f7d4e; --bad:#9a3b2e; --gold:#a8762e;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--paper); color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    line-height:1.62; margin:0; padding:3rem 1.2rem 5rem}
+  .wrap{max-width:42rem; margin:0 auto}
+  .kicker{font-size:.72rem; text-transform:uppercase; letter-spacing:.14em; color:var(--accent); margin:0 0 .4rem}
+  h1{font-size:1.95rem; font-weight:600; letter-spacing:-.015em; line-height:1.12; margin:0 0 .5rem}
+  .why{color:var(--soft); font-style:italic; margin:0 0 2.2rem; font-size:1.02rem}
+  h2{font-size:1.26rem; font-weight:600; margin:2.6rem 0 .7rem; letter-spacing:-.01em}
+  p{margin:.7rem 0}
+  .fr{font-weight:600}
+  .trig{font-family:ui-monospace,Menlo,monospace; background:#f0e9dc; padding:.05rem .35rem; border-radius:3px; font-size:.85em}
+  .ipa{color:var(--accent2); font-style:italic}
+  blockquote{margin:1.2rem 0; padding:.2rem 0 .2rem 1.1rem; border-left:3px solid var(--accent2); font-style:italic; color:#4a443d}
+  a{color:var(--accent)}
+  sup a{text-decoration:none}
+  .doors{display:grid; grid-template-columns:1fr 1fr 1fr; gap:.7rem; margin:1.3rem 0}
+  .door{background:#fff; border:1px solid var(--rule); border-top:4px solid var(--gold); border-radius:5px; padding:.9rem .8rem}
+  .door h3{margin:.1rem 0 .4rem; font-size:1.5rem; color:var(--accent2)}
+  .door .t{font-family:ui-monospace,Menlo,monospace; font-size:.78rem; color:var(--soft)}
+  .door p{font-size:.85rem; margin:.5rem 0 0}
+  @media(max-width:560px){.doors{grid-template-columns:1fr}}
+  .step{display:flex; gap:.7rem; align-items:flex-start; background:#fff; border:1px solid var(--rule); border-radius:5px; padding:.8rem 1rem; margin:.7rem 0}
+  .step .n{flex:0 0 auto; width:1.7rem; height:1.7rem; border-radius:50%; background:var(--accent2); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:600; font-size:.95rem}
+  .step div{font-size:.95rem}
+  .pull{background:#fff; border:1px solid var(--rule); border-left:4px solid var(--accent); padding:1rem 1.2rem; border-radius:3px; margin:1.4rem 0}
+  .quiz{background:#fff; border:1px solid var(--rule); border-radius:5px; padding:1.1rem 1.2rem; margin:1.3rem 0}
+  .quiz .q{font-weight:600; margin:0 0 .8rem}
+  .opt{display:block; width:100%; text-align:left; font:inherit; cursor:pointer; background:var(--paper);
+       border:1px solid var(--rule); border-radius:4px; padding:.55rem .8rem; margin:.4rem 0; transition:.15s}
+  .opt:hover{border-color:var(--accent2)}
+  .opt.correct{background:#eaf3ec; border-color:var(--good); color:var(--good); font-weight:600}
+  .opt.wrong{background:#f6ebe9; border-color:var(--bad); color:var(--bad)}
+  .fb{font-size:.92rem; margin:.6rem 0 0; min-height:1.1rem; color:var(--soft)}
+  .fb.show{color:var(--ink)}
+  .progress{font-size:.78rem; color:var(--soft); text-transform:uppercase; letter-spacing:.08em; margin-top:.4rem}
+  .src{background:#f3ede2; border-radius:5px; padding:1rem 1.2rem; margin:2.2rem 0; font-size:.95rem}
+  .src b{color:var(--accent)}
+  footer{margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); font-size:.88rem; color:var(--soft)}
+  .refs{font-size:.8rem; color:var(--soft); margin-top:2rem}
+  .refs li{margin:.25rem 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Lição 0003 · Gramática falada · nascida do seu próprio « j'en ai »</p>
+  <h1>Siga a preposição</h1>
+  <p class="why">Você perguntou por que o <span class="fr">en</span> estava em « j'en veux pas », e depois produziu « j'en ai » certinho de primeira. Ou seja, você já sente uma das três portas. Esta lição te entrega a <em>regra única</em> por trás dos três pronomes — <span class="fr">le/la/les</span>, <span class="fr">y</span>, <span class="fr">en</span> — pra você parar de adivinhar e começar a escolher. <span style="font-style:normal">(Ela assume as preposições <span class="fr">à</span> e <span class="fr">de</span> da <a href="0002-a-de-prepositions.html">Lição 0002</a> — se elas ainda escorregam, volta lá primeiro.)</span></p>
+
+  <h2>Não são três regras. É uma só.</h2>
+  <p>Todo verbo francês "pede" o seu objeto de uma entre três maneiras. O pronome só <strong>ecoa a preposição</strong> que o verbo usa. Ache a preposição, e o pronome já está decidido pra você.<sup><a href="#r1">1</a></sup> (Se isso ainda soa abstrato, o <a href="#corrente">resumo logo abaixo</a> destrincha a corrente passo a passo.)</p>
+
+  <div class="doors">
+    <div class="door">
+      <div class="t">sem preposição</div>
+      <h3>le / la / les</h3>
+      <div class="t">objeto direto</div>
+      <p>Tu vois <u>la tour</u> ?<br>→ Je <span class="fr">la</span> vois.</p>
+    </div>
+    <div class="door">
+      <div class="t">verbo + <span class="trig">à</span></div>
+      <h3>y</h3>
+      <div class="t">à + coisa / lugar</div>
+      <p>Tu vas <u>à Paris</u> ?<br>→ J'<span class="fr">y</span> vais.</p>
+    </div>
+    <div class="door">
+      <div class="t">verbo + <span class="trig">de</span></div>
+      <h3>en</h3>
+      <div class="t">de + coisa / quantidade</div>
+      <p>Tu veux <u>du vin</u> ?<br>→ J'<span class="fr">en</span> veux.</p>
+    </div>
+  </div>
+
+  <blockquote>O sistema inteiro num movimento só: <strong>ache a preposição → escolha a porta → jogue antes do verbo.</strong> <span class="trig">∅</span>→le/la/les, <span class="trig">à</span>→y, <span class="trig">de</span>→en.</blockquote>
+
+  <h2 id="corrente">Resumo: a corrente verbo → preposição → pronome</h2>
+  <p>A frase lá em cima ("o pronome ecoa a preposição") tem um nome que você já domina em português: <strong>regência verbal</strong>. Três elos:</p>
+  <div class="step"><span class="n">1</span><div><strong>O verbo manda.</strong> Cada verbo francês se liga ao objeto de um jeito fixo — direto, com <span class="trig">à</span>, ou com <span class="trig">de</span>. É propriedade do verbo, que você decora junto com ele — igual em português: <em>gostar <strong>de</strong>, precisar <strong>de</strong>, assistir <strong>a</strong></em>.</div></div>
+  <div class="step"><span class="n">2</span><div><strong>A preposição é a "etiqueta" do objeto.</strong> Com o objeto por extenso, a etiqueta fica à vista: <span class="fr">je vois <u>la tour</u></span> (sem etiqueta) · <span class="fr">je pense <u>à</u> mon voyage</span> · <span class="fr">j'ai besoin <u>de</u> repos</span>.</div></div>
+  <div class="step"><span class="n">3</span><div><strong>O pronome copia a etiqueta.</strong> Ao trocar o objeto por um pronome, quem escolhe é a etiqueta — <em>não</em> o significado: etiqueta nenhuma → <span class="fr">le/la/les</span>, etiqueta <span class="trig">à</span> → <span class="fr">y</span>, etiqueta <span class="trig">de</span> → <span class="fr">en</span>.</div></div>
+
+  <div class="pull">
+    <strong>O pulo do gato (e a pegadinha 🇧🇷):</strong> a etiqueta é do verbo <em>francês</em>, e nem sempre bate com o verbo português.
+    <ul style="margin:.5rem 0 0">
+      <li><span class="fr">penser <span class="trig">à</span></span> = pensar <strong>em</strong> → <span class="fr">j'y pense</span> (porta do <span class="trig">à</span>, não do <span class="trig">de</span>!)</li>
+      <li><span class="fr">avoir besoin <span class="trig">de</span></span> = precisar <strong>de</strong> ✓ → <span class="fr">j'en ai besoin</span></li>
+      <li><span class="fr">téléphoner <span class="trig">à</span> qqn</span> = telefonar <strong>para</strong> alguém → porta do <span class="trig">à</span></li>
+    </ul>
+    Por isso aprenda sempre o verbo francês <strong>junto com a preposição dele</strong>. Sabendo a etiqueta, o pronome é automático.
+  </div>
+
+  <h2>Por que isso é a <em>arquitetura</em>, não uma regra</h2>
+  <p>Repare: o <span class="fr">en</span> já mora dentro do partitivo que você usa todo dia — <span class="fr">du</span> vin, <span class="fr">de la</span> bière, <span class="fr">des</span> frites — tudo isso é <span class="trig">de</span> + alguma coisa. Então, quando você substitui, claro que desaba na porta do <span class="trig">de</span>: <span class="fr">en</span>. E o <span class="fr">y</span> é só o espelho do mundo do <span class="trig">à</span> — destinos (<span class="fr">à</span> Paris) e verbos como <em>penser <span class="trig">à</span></em> → <span class="fr">j'y pense</span>. Os pronomes não são arbitrários; são as preposições disfarçadas.</p>
+
+  <h2>🇧🇷 A armadilha do português, nomeada</h2>
+  <p>O português te deixa abrir um buraco: <em>"Quer vinho?" → "Quero."</em> O francês <strong>recusa o buraco</strong> — precisa de um clítico colado no verbo. Seu trabalho não é traduzir <em>"disso / lá"</em>; é perguntar <strong>qual preposição o verbo francês pede</strong>, e deixar isso escolher o pronome. <em>Vou lá</em> não é « je vais là » — é <span class="fr">j'y vais</span>, porque <em>aller</em> anda com <span class="trig">à</span>.</p>
+
+  <div class="pull">
+    <strong>Uma coisa que esta lição NÃO cobre ainda:</strong> empilhar dois pronomes (« je <span class="fr">le lui</span> donne », « il y <span class="fr">en</span> a »). Isso é um quebra-cabeça de ordem à parte — faremos quando estes três estiverem automáticos. Não carregue isso agora.
+  </div>
+
+  <h2>🗣️ Como as portas soam na velocidade</h2>
+  <p>Os três são minúsculos e átonos, então derretem no verbo. Já carregue as formas derretidas pra não serem emboscado:</p>
+  <p>• <span class="fr">Il y en a</span> → <span class="ipa">"i'an a" ("ian-na")</span> (tem (disso)) &nbsp; • <span class="fr">J'y vais</span> → <span class="ipa">"j'vé"</span> &nbsp; • <span class="fr">Vas-y !</span> → <span class="ipa">"vazi !"</span> (vai! / manda ver!) &nbsp; • <span class="fr">Je l'ai</span> → <span class="ipa">"jlé"</span></p>
+
+  <h2>Agora escolha a porta certa — de memória</h2>
+  <p>Cinco checagens. Em cada uma, pergunte primeiro: <em>qual preposição?</em> Depois escolha o pronome.</p>
+  <div class="quiz" id="quiz"></div>
+
+  <div class="src">
+    <b>Fonte primária para ler:</b>
+    <a href="https://www.lawlessfrench.com/grammar/adverbial-pronouns/" target="_blank">Lawless French — Y and En (pronomes adverbiais)</a>.
+    A referência gratuita mais clara sobre a divisão <span class="trig">à</span>→y / <span class="trig">de</span>→en, com regras de posição. Para <span class="fr">le/la/les</span>: <a href="https://french.kwiziq.com/revision/grammar/when-to-use-le-la-l-or-les-to-replace-nouns-direct-object-pronouns" target="_blank">Kwiziq — direct object pronouns</a>.<br>
+    <span style="font-size:.85rem;color:var(--soft)">Depois ouça-os ao vivo no <a href="https://www.youtube.com/@EasyFrench" target="_blank">Easy French</a> — preste atenção em « i'an a » e « vas-y ». Agora você vai ouvir em todo lugar.</span>
+  </div>
+
+  <ol class="refs" id="r-list">
+    <li id="r1"><a href="https://www.lawlessfrench.com/grammar/adverbial-pronouns/" target="_blank">Lawless French — Pronomes adverbiais Y e En</a>: y substitui <span class="trig">à</span>+substantivo, en substitui <span class="trig">de</span>+substantivo; ambos vêm antes do verbo, exceto no imperativo afirmativo. Objetos diretos: <a href="https://french.kwiziq.com/revision/grammar/when-to-use-le-la-l-or-les-to-replace-nouns-direct-object-pronouns" target="_blank">Kwiziq</a>.</li>
+  </ol>
+
+  <footer>
+    <strong>Continua sendo sua conversa.</strong> Quer que eu treine isso até ficar automático, acrescente a versão para pessoas (<span class="fr">lui/leur</span>), ou parta para a ordem de empilhamento dos pronomes? É só falar.<br><br>
+    Ancorada na sua <a href="../MISSION.md">missão</a> · cartão de referência <a href="../reference/object-pronouns.html">companheiro</a> · anterior: <a href="0002-a-de-prepositions.html">à e de (pré-requisito)</a>.
+  </footer>
+</div>
+
+<script>
+const QUESTIONS = [
+  {
+    q: "« Tu penses à ton voyage ? » O verbo é penser à. Responda “sim, penso nisso”:",
+    opts: ["Oui, je le pense", "Oui, j'en pense", "Oui, j'y pense", "Oui, je la pense"],
+    correct: 2,
+    fb: "penser à → a porta do à → y. « J'y pense. » Siga a preposição, não o português."
+  },
+  {
+    q: "« Tu as besoin de ça ? » (avoir besoin DE). Responda “sim, preciso disso”:",
+    opts: ["Oui, j'en ai besoin", "Oui, j'y ai besoin", "Oui, je l'ai besoin", "Oui, je en besoin"],
+    correct: 0,
+    fb: "avoir besoin de → a porta do de → en. « J'en ai besoin. »"
+  },
+  {
+    q: "« Tu connais ma sœur ? » (connaître, sem preposição). Responda “sim, conheço ela”:",
+    opts: ["Oui, j'en connais", "Oui, je la connais", "Oui, j'y connais", "Oui, je lui connais"],
+    correct: 1,
+    fb: "Sem preposição → objeto direto → la (feminino). « Je la connais. »"
+  },
+  {
+    q: "Na fala: « j'vé » rumo a um destino. Por extenso, é:",
+    opts: ["je le vois bientôt", "je veux y aller", "je vais le voir", "j'y vais maintenant"],
+    correct: 3,
+    fb: "« J'y vais » → derretido em “j'vé”. aller pede à, então o pronome é y."
+  },
+  {
+    q: "Português « Quer vinho? » → « Quero ». O francês falado natural não deixa buraco:",
+    opts: ["Oui, je veux", "Oui, j'en veux", "Oui, je le veux", "Oui, j'y veux"],
+    correct: 1,
+    fb: "du vin = de+vin → a porta do de → en. « J'en veux. » O francês não deixa o buraco."
+  }
+];
+const quiz = document.getElementById('quiz');
+let done = 0;
+QUESTIONS.forEach((item, qi) => {
+  const block = document.createElement('div');
+  const qp = document.createElement('p'); qp.className='q'; qp.textContent=(qi+1)+'. '+item.q; block.appendChild(qp);
+  const fb = document.createElement('p'); fb.className='fb';
+  item.opts.forEach((opt, oi) => {
+    const b = document.createElement('button'); b.className='opt'; b.textContent=opt;
+    b.onclick = () => {
+      if (b.dataset.locked) return;
+      Array.from(block.querySelectorAll('.opt')).forEach(x=>x.dataset.locked='1');
+      if (oi === item.correct){ b.classList.add('correct'); fb.textContent='✓ '+item.fb; }
+      else { b.classList.add('wrong'); block.querySelectorAll('.opt')[item.correct].classList.add('correct'); fb.textContent='✗ '+item.fb; }
+      fb.classList.add('show'); done++; tick();
+    };
+    block.appendChild(b);
+  });
+  block.appendChild(fb); quiz.appendChild(block);
+});
+const prog = document.createElement('p'); prog.className='progress'; quiz.appendChild(prog);
+function tick(){ prog.textContent = done<QUESTIONS.length ? (done+' / '+QUESTIONS.length+' respondidas') : 'Pronto. A regra é um movimento só: ache a preposição → escolha a porta.'; }
+tick();
+</script>
+</body>
+</html>

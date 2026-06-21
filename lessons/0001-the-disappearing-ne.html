@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lição 0001 — O ne que some</title>
+<style>
+  :root{
+    --ink:#2b2724; --paper:#fbf7ef; --accent:#9a3b2e; --accent2:#2e5d63;
+    --rule:#d9cfc0; --soft:#6f675e; --good:#3f7d4e; --bad:#9a3b2e;
+  }
+  *{box-sizing:border-box}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    line-height:1.62; margin:0; padding:3rem 1.2rem 5rem;
+  }
+  .wrap{max-width:42rem; margin:0 auto}
+  .kicker{font-size:.72rem; text-transform:uppercase; letter-spacing:.14em; color:var(--accent); margin:0 0 .4rem}
+  h1{font-size:2rem; font-weight:600; letter-spacing:-.015em; line-height:1.12; margin:0 0 .5rem}
+  .why{color:var(--soft); font-style:italic; margin:0 0 2.2rem; font-size:1.02rem}
+  h2{font-size:1.28rem; font-weight:600; margin:2.6rem 0 .7rem; letter-spacing:-.01em}
+  p{margin:.7rem 0}
+  .fr{font-weight:600}
+  .strike{color:#bcae9f; text-decoration:line-through}
+  .ipa{color:var(--accent2); font-style:italic}
+  blockquote{margin:1.2rem 0; padding:.2rem 0 .2rem 1.1rem; border-left:3px solid var(--accent2);
+             font-style:italic; color:#4a443d}
+  .pull{background:#fff; border:1px solid var(--rule); border-left:4px solid var(--accent);
+        padding:1rem 1.2rem; border-radius:3px; margin:1.4rem 0}
+  .step{display:flex; gap:.8rem; align-items:baseline; margin:.5rem 0}
+  .step .n{font-size:.72rem; color:#fff; background:var(--accent2); border-radius:50%;
+           width:1.4rem; height:1.4rem; display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto}
+  a{color:var(--accent)}
+  sup a{text-decoration:none}
+  .quiz{background:#fff; border:1px solid var(--rule); border-radius:5px; padding:1.1rem 1.2rem; margin:1.3rem 0}
+  .quiz .q{font-weight:600; margin:0 0 .8rem}
+  .opt{display:block; width:100%; text-align:left; font:inherit; cursor:pointer;
+       background:var(--paper); border:1px solid var(--rule); border-radius:4px;
+       padding:.55rem .8rem; margin:.4rem 0; transition:.15s}
+  .opt:hover{border-color:var(--accent2)}
+  .opt.correct{background:#eaf3ec; border-color:var(--good); color:var(--good); font-weight:600}
+  .opt.wrong{background:#f6ebe9; border-color:var(--bad); color:var(--bad)}
+  .fb{font-size:.92rem; margin:.6rem 0 0; min-height:1.1rem; color:var(--soft)}
+  .fb.show{color:var(--ink)}
+  .progress{font-size:.78rem; color:var(--soft); text-transform:uppercase; letter-spacing:.08em; margin-top:.4rem}
+  .src{background:#f3ede2; border-radius:5px; padding:1rem 1.2rem; margin:2.2rem 0; font-size:.95rem}
+  .src b{color:var(--accent)}
+  footer{margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); font-size:.88rem; color:var(--soft)}
+  .refs{font-size:.8rem; color:var(--soft); margin-top:2rem}
+  .refs li{margin:.25rem 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Lição 0001 · Francês falado · ligada ao seu medo de parisiense rápido</p>
+  <h1>O <span class="strike">ne</span> que some</h1>
+  <p class="why">Você disse que trava quando falam francês rápido. Aqui está o maior motivo de o francês falado não parecer nada com a página — e, assim que você ouvir isso, uma quantidade enorme de "francês rápido" desacelera. Isto também responde diretamente a uma das suas três perguntas de gramática: <em>como a negação realmente funciona no francês falado?</em></p>
+
+  <h2>O que o livro escondeu de você</h2>
+  <p>Te ensinaram a negação como um sanduíche: <span class="fr">ne … pas</span>. <span class="strike">Je ne sais pas.</span> Duas fatias de pão em volta do verbo.</p>
+  <p><strong>O parisiense joga fora a primeira fatia.</strong> Na fala real ele diz <span class="fr">je sais pas</span> — e, mais rápido ainda, <span class="ipa">"ché pa."</span> O <span class="fr">ne</span> simplesmente sumiu. Não é preguiça, não é errado — <em>isto é</em> a língua falada.</p>
+  <p>Sumiu o quanto? Na fala parisiense gravada, o <span class="fr">ne</span> sobreviveu só cerca de <strong>8% das vezes</strong> nos anos 1990, contra ~16% duas décadas antes — e a tendência continua caindo.<sup><a href="#r1">1</a></sup> Você passou anos escutando <em>atrás</em> de um som que, na maior parte do tempo, não está lá.</p>
+
+  <div class="pull">
+    <strong>Reprograme o ouvido:</strong> a negação no francês falado vive <em>depois</em> do verbo, na segunda palavra. Pare de esperar o <span class="fr">ne</span>. Comece a caçar <span class="fr">pas, plus, jamais, rien, personne</span>.
+  </div>
+
+  <h2>Por que funciona assim — a história de 800 anos</h2>
+  <p>Não é desleixo. É um pêndulo que vem oscilando desde o francês antigo. Veja a arquitetura se mexer:<sup><a href="#r1">1</a></sup></p>
+  <div class="step"><span class="n">1</span><div><strong>Francês antigo:</strong> o <span class="fr">ne</span> sozinho dava conta. <span class="fr">Je ne marche</span> = "eu não ando."</div></div>
+  <div class="step"><span class="n">2</span><div><strong>Reforço:</strong> os falantes acrescentaram um intensificador para dar ênfase — <span class="fr">pas</span> significava literalmente <em>"um passo"</em>. <span class="fr">Je ne marche pas</span> = "eu não ando <em>um passo</em>." (Outros competiram: <span class="fr">point</span> = "um ponto", <span class="fr">mie</span> = "uma migalha".)</div></div>
+  <div class="step"><span class="n">3</span><div><strong>Desbotamento:</strong> <span class="fr">pas</span> venceu, perdeu o sentido de "passo" e virou o negador de verdade. O sanduíche <span class="fr">ne…pas</span> congelou como gramática "correta".</div></div>
+  <div class="step"><span class="n">4</span><div><strong>Hoje:</strong> a palavra original <span class="fr">ne</span> definha na fala. O francês está voltando para a negação de <em>uma palavra</em> só — mas agora a palavra fica <strong>depois</strong> do verbo: <span class="fr">je marche pas</span>.</div></div>
+  <blockquote>O reforço comeu o original. Os linguistas chamam isso de <strong>ciclo de Jespersen</strong> — e você está vivendo a fase final dele em tempo real.</blockquote>
+
+  <h2>🇧🇷 O que o seu português está fazendo</h2>
+  <p>O português é simples: uma palavra, antes do verbo — <em>não falo</em>. Seu instinto quer um único negador, e esse instinto está <em>certo</em> — o francês também caminha de volta para uma palavra só. Você só precisa movê-la: não <em>antes</em> do verbo como o <em>não</em>, mas <em>depois</em> dele. <em>Não falo</em> → <span class="fr">je parle pas</span>. Mesma lógica, posição espelhada.</p>
+
+  <h2>Uma armadilha que inverte o sentido</h2>
+  <p><span class="fr">plus</span> são dois inimigos vestindo a mesma grafia. O <strong>-s</strong> final decide tudo:</p>
+  <p>👉 <span class="fr">J'en veux plus</span> <span class="ipa">("plu", s mudo)</span> = <strong>não</strong> quero <strong>mais</strong>.<br>
+     👉 <span class="fr">J'en veux plus</span> <span class="ipa">("pluss", s pronunciado)</span> = quero <strong>mais</strong>.</p>
+  <p>Num café em Paris, essa é a diferença entre "para" e "continua enchendo". Ouça o <strong>-s</strong>. (Mais no <a href="../reference/spoken-negation.html#plus-trap">cartão de referência</a>.)</p>
+
+  <h2>Agora recupere — não fique só concordando</h2>
+  <p>Quatro checagens rápidas. Responda de memória; o feedback é instantâneo.</p>
+
+  <div class="quiz" id="quiz"></div>
+
+  <div class="src">
+    <b>Assista a isto, ativamente, antes da próxima sessão.</b><br>
+    <a href="https://www.youtube.com/@EasyFrench" target="_blank">Easy French</a> — entrevistas de rua sem roteiro em Paris, legendas duplas FR/EN. Escolha qualquer episódio. <strong>Sua única tarefa:</strong> contar quantas vezes você ouve alguém <em>de fato dizer</em> <span class="fr">ne</span> numa negação. Você vai se surpreender com a raridade. É justamente o francês rápido e real que te dá medo — encarado de frente.<br>
+    <span style="font-size:.85rem;color:var(--soft)">Escuta extra: <a href="https://innerfrench.com/podcast/" target="_blank">InnerFrench</a> (devagar, calibrado para intermediário) e <a href="https://www.youtube.com/@pieceoffrench" target="_blank">Piece of French</a>.</span>
+  </div>
+
+  <ol class="refs" id="r-list">
+    <li id="r1"><a href="https://www.learnfrenchwithclemence.com/blog/why-do-the-french-drop-the-ne-in-negations" target="_blank">"Why Do the French Drop the 'Ne' in Negations?"</a> — panorama + os números de Paris (16%→8%) e a história de <em>pas</em>/<em>point</em>/<em>mie</em>. Respaldo acadêmico: <a href="https://www.cambridge.org/core/journals/journal-of-french-language-studies/article/que-dalle-the-evolution-of-a-french-colloquial-negation-word/883EFCFE261137687F128BBD9CB62843" target="_blank">Journal of French Language Studies (Cambridge)</a>.</li>
+  </ol>
+
+  <footer>
+    <strong>Isto é uma conversa, não uma apostila.</strong> Se algo aqui não ficou claro — ou se você quiser que eu treine a armadilha do <span class="fr">plus</span>, ou monte a próxima lição em cima do seu instinto de imparfait/passé composé — é só pedir. Sou seu professor; responde e a gente continua.<br><br>
+    Ancorada na sua <a href="../MISSION.md">missão</a> · cartão de referência <a href="../reference/spoken-negation.html">companheiro</a> · a seguir: tornar consciente o seu instinto de tempos verbais.
+  </footer>
+</div>
+
+<script>
+const QUESTIONS = [
+  {
+    q: "Um parisiense diz « ché pa ». Qual é a forma escrita completa?",
+    opts: ["Je ne sais pas du tout", "Je ne sais pas vraiment", "Je ne le sais pas", "Je ne sais pas"],
+    correct: 3,
+    fb: "Isso — « je ne sais pas » desaba em « ché pa »: ne sumiu, je+sais se fundem."
+  },
+  {
+    q: "Na fala rápida, onde a negação de fato mora?",
+    opts: ["Numa palavra antes do verbo", "Na palavra depois do verbo", "Na terminação do verbo", "No tom da voz"],
+    correct: 1,
+    fb: "Sim — o ne some, então pas / plus / jamais / rien depois do verbo carrega tudo."
+  },
+  {
+    q: "Você ouve « j'en veux plu » com o -s final MUDO. Significa:",
+    opts: ["a pessoa quer bem mais", "a pessoa quer um pouco", "a pessoa não quer mais", "a pessoa quer o máximo"],
+    correct: 2,
+    fb: "Correto — s mudo = plus negativo = “não mais”. Com s soando seria “mais”."
+  },
+  {
+    q: "O português “não falo” vira, no francês falado natural:",
+    opts: ["je ne parle pas", "ne je parle pas", "je pas parle", "je parle pas"],
+    correct: 3,
+    fb: "Exato — um negador só, mas movido para DEPOIS do verbo: « je parle pas »."
+  }
+];
+
+const quiz = document.getElementById('quiz');
+let done = 0;
+QUESTIONS.forEach((item, qi) => {
+  const block = document.createElement('div');
+  const qp = document.createElement('p'); qp.className='q'; qp.textContent=(qi+1)+'. '+item.q; block.appendChild(qp);
+  const fb = document.createElement('p'); fb.className='fb';
+  item.opts.forEach((opt, oi) => {
+    const b = document.createElement('button'); b.className='opt'; b.textContent=opt;
+    b.onclick = () => {
+      if (b.dataset.locked) return;
+      Array.from(block.querySelectorAll('.opt')).forEach(x=>x.dataset.locked='1');
+      if (oi === item.correct){ b.classList.add('correct'); fb.textContent='✓ '+item.fb; }
+      else { b.classList.add('wrong'); block.querySelectorAll('.opt')[item.correct].classList.add('correct'); fb.textContent='✗ '+item.fb; }
+      fb.classList.add('show'); done++; tick();
+    };
+    block.appendChild(b);
+  });
+  block.appendChild(fb);
+  quiz.appendChild(block);
+});
+const prog = document.createElement('p'); prog.className='progress'; quiz.appendChild(prog);
+function tick(){ prog.textContent = done<QUESTIONS.length ? (done+' / '+QUESTIONS.length+' respondidas') : 'Pronto — agora vá contar o ne ausente num vídeo real.'; }
+tick();
+</script>
+</body>
+</html>

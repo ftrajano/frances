@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chave de pronúncia — IPA do francês ancorado no português</title>
+<style>
+  :root{
+    --ink:#2b2724; --paper:#fbf7ef; --accent:#9a3b2e; --accent2:#2e5d63;
+    --rule:#d9cfc0; --soft:#6f675e; --good:#3f7d4e; --bad:#9a3b2e; --gold:#a8762e;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--paper); color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    line-height:1.6; margin:0; padding:3rem 1.2rem 5rem}
+  .wrap{max-width:44rem; margin:0 auto}
+  .kicker{font-size:.72rem; text-transform:uppercase; letter-spacing:.14em; color:var(--accent); margin:0 0 .4rem}
+  h1{font-size:1.9rem; font-weight:600; letter-spacing:-.015em; line-height:1.14; margin:0 0 .5rem}
+  .why{color:var(--soft); font-style:italic; margin:0 0 2rem; font-size:1.02rem}
+  h2{font-size:1.24rem; font-weight:600; margin:2.4rem 0 .6rem; letter-spacing:-.01em}
+  p{margin:.7rem 0}
+  .fr{font-weight:600}
+  .ipa{color:var(--accent2); font-style:italic; font-family:"Gentium Plus","Doulos SIL","Charis SIL","Iowan Old Style",serif}
+  a{color:var(--accent)}
+  table{width:100%; border-collapse:collapse; margin:.6rem 0 1rem; font-size:.95rem}
+  th,td{text-align:left; padding:.42rem .55rem; border-bottom:1px solid var(--rule); vertical-align:top}
+  th{font-size:.7rem; text-transform:uppercase; letter-spacing:.07em; color:var(--soft); font-weight:600}
+  td.sym{font-weight:700; color:var(--accent2); font-style:italic; white-space:nowrap; font-size:1.05rem}
+  tr.new td{background:#fbf1e3}
+  tr.new td.sym{color:var(--gold)}
+  .tag{display:inline-block; font-size:.62rem; text-transform:uppercase; letter-spacing:.06em; font-weight:700; color:#fff; background:var(--gold); border-radius:3px; padding:.05rem .35rem; vertical-align:middle; margin-left:.3rem}
+  blockquote{margin:1.2rem 0; padding:.2rem 0 .2rem 1.1rem; border-left:3px solid var(--accent2); font-style:italic; color:#4a443d}
+  .pull{background:#fff; border:1px solid var(--rule); border-left:4px solid var(--gold); padding:1rem 1.2rem; border-radius:3px; margin:1.4rem 0}
+  .pull.br{border-left-color:var(--good)}
+  .pull h3{margin:.1rem 0 .5rem; font-size:1.05rem; color:var(--gold)}
+  .pull.br h3{color:var(--good)}
+  footer{margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); font-size:.88rem; color:var(--soft)}
+  .refs{font-size:.8rem; color:var(--soft); margin-top:2rem}
+  .legend{font-size:.82rem; color:var(--soft); margin:.3rem 0 1rem}
+  .legend .chip{background:#fbf1e3; border:1px solid var(--gold); border-radius:3px; padding:.05rem .4rem; color:var(--gold); font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Referência · Chave de pronúncia · o decoder do IPA</p>
+  <h1>O IPA do francês, ancorado no português</h1>
+  <p class="why">Isto não é uma lição — é o cartão que você consulta toda vez que vê <span class="ipa">/ʒə vu.dʁɛ/</span> numa lição e pensa "que som é esse?". Cada símbolo está preso a um som que você <strong>já faz em português</strong>. Boa notícia: o francês e o português dividem a maioria dos sons — sobram só uns cinco que você precisa aprender do zero, e esses estão <span class="chip">destacados</span>.</p>
+
+  <p class="legend">Linhas <span class="chip">destacadas</span> = som que o português <strong>não tem</strong>. Esses exigem boca nova; o resto você já sabe, é só colar o rótulo.</p>
+
+  <h2>Vogais orais</h2>
+  <table>
+    <tr><th>IPA</th><th>Como no francês</th><th>Som em português</th></tr>
+    <tr><td class="sym">/a/</td><td class="fr">la, café</td><td>o <strong>a</strong> de <em>pá, casa</em></td></tr>
+    <tr><td class="sym">/i/</td><td class="fr">ici, vie</td><td>o <strong>i</strong> de <em>vi, lindo</em></td></tr>
+    <tr><td class="sym">/e/</td><td class="fr">été, les, café</td><td>o <strong>ê</strong> fechado de <em>você, mês</em></td></tr>
+    <tr><td class="sym">/ɛ/</td><td class="fr">père, mère, sept</td><td>o <strong>é</strong> aberto de <em>pé, festa</em></td></tr>
+    <tr><td class="sym">/o/</td><td class="fr">mot, eau, vélo</td><td>o <strong>ô</strong> fechado de <em>avô, bolo</em></td></tr>
+    <tr><td class="sym">/ɔ/</td><td class="fr">port, homme, école</td><td>o <strong>ó</strong> aberto de <em>pó, bola</em></td></tr>
+    <tr><td class="sym">/u/</td><td class="fr">vous, ou, beaucoup &nbsp;<span style="color:var(--soft);font-weight:400">(escrito “ou”)</span></td><td>o <strong>u</strong> de <em>tu, uva</em></td></tr>
+    <tr class="new"><td class="sym">/y/</td><td class="fr">tu, rue, une, voiture &nbsp;<span style="color:var(--soft);font-weight:400">(escrito “u”)</span><span class="tag">novo</span></td><td>NÃO existe em PT. Faça a boca de <strong>u</strong> (biquinho) mas tente dizer <strong>i</strong>. Lábios em “u”, língua em “i”.</td></tr>
+    <tr class="new"><td class="sym">/ø/</td><td class="fr">deux, peu, eux<span class="tag">novo</span></td><td>NÃO existe. Boca de <strong>ô</strong> (arredondada) dizendo <strong>ê</strong>. É um “eu” fechado.</td></tr>
+    <tr class="new"><td class="sym">/œ/</td><td class="fr">peur, sœur, fleur<span class="tag">novo</span></td><td>NÃO existe. Boca de <strong>ó</strong> (arredondada) dizendo <strong>é</strong>. Um “eu” aberto.</td></tr>
+    <tr class="new"><td class="sym">/ə/</td><td class="fr">le, je, ce &nbsp;<span style="color:var(--soft);font-weight:400">(o “e mudo”)</span><span class="tag">novo</span></td><td>Quase um <strong>e</strong> fraquinho, relaxado — e na fala rápida some (Lição 0001/0005: <span class="fr">je</span> → <span class="ipa">/ʒ/</span>).</td></tr>
+  </table>
+
+  <h2>Vogais nasais — aqui você leva vantagem</h2>
+  <p>O português <strong>tem</strong> vogal nasal (pão, sim, bom, um) — o inglês não. Por isso o francês nasal, que aterroriza americano, pra você é quase de casa. O segredo: é a vogal nasalizada <em>sem</em> pronunciar o “n/m” no fim.</p>
+  <table>
+    <tr><th>IPA</th><th>Como no francês</th><th>Som em português</th></tr>
+    <tr><td class="sym">/ɑ̃/</td><td class="fr">an, en — France, dans, temps</td><td>o nasal de <em>tampa, ano</em> (an/ã), sem soltar o “n”</td></tr>
+    <tr><td class="sym">/ɔ̃/</td><td class="fr">on — bon, non, maison</td><td>o nasal de <em>bom, som, tombo</em> (om/on)</td></tr>
+    <tr><td class="sym">/ɛ̃/</td><td class="fr">in, ain — vin, pain, main</td><td>o nasal de <em>sim, cinto</em> (im/in), bem aberto</td></tr>
+    <tr><td class="sym">/œ̃/</td><td class="fr">un, brun &nbsp;<span style="color:var(--soft);font-weight:400">(“un café”)</span></td><td>parecido com <span class="ipa">/ɛ̃/</span> pra maioria dos franceses hoje; tipo <em>um</em> bem aberto</td></tr>
+  </table>
+  <blockquote>Use o nariz: encoste de leve a ponta da língua em lugar nenhum e deixe o ar sair pelo nariz na vogal. Você já faz isso falando “pão” — é o mesmo motor.</blockquote>
+
+  <h2>Consoantes que importam (o resto é igual ao PT)</h2>
+  <table>
+    <tr><th>IPA</th><th>Como no francês</th><th>Som em português</th></tr>
+    <tr class="new"><td class="sym">/ʁ/</td><td class="fr">rue, Paris, merci, France<span class="tag">novo</span></td><td>NÃO é o nosso “r”. É gutural, lá no fundo da garganta — perto do <strong>rr</strong> carioca de <em>“carro”</em> ou de um “r” raspado. O som mais francês de todos.</td></tr>
+    <tr><td class="sym">/ʒ/</td><td class="fr">je, jour, génial, manger</td><td>o <strong>j</strong> de <em>jogo, gente</em> — idêntico</td></tr>
+    <tr><td class="sym">/ʃ/</td><td class="fr">chat, chien, chaud</td><td>o <strong>ch/x</strong> de <em>chave, xícara</em></td></tr>
+    <tr><td class="sym">/ɲ/</td><td class="fr">montagne, signe (gn)</td><td>o <strong>nh</strong> de <em>ninho, banho</em></td></tr>
+    <tr><td class="sym">/j/</td><td class="fr">payer, fille, travail</td><td>o <strong>i</strong> de <em>pai, mãe</em> (semivogal)</td></tr>
+    <tr><td class="sym">/z/</td><td class="fr">maison, rose, zéro</td><td>o <strong>z</strong> de <em>casa, mesa</em> (s entre vogais)</td></tr>
+    <tr class="new"><td class="sym">/ɥ/</td><td class="fr">huit, lui, nuit<span class="tag">novo</span></td><td>raro; é o <span class="ipa">/y/</span> virando semivogal — tipo um “u-i” colado bem rápido</td></tr>
+  </table>
+  <p style="font-size:.92rem;color:var(--soft)">Os outros — <span class="ipa">p b t d k g f v s m n l w</span> — soam como em português. Não precisam de rótulo.</p>
+
+  <div class="pull">
+    <h3>Os 5 sons pra mirar (o investimento de pronúncia)</h3>
+    Se você dominar só estes, 90% do seu sotaque melhora:
+    <ol style="margin:.5rem 0 0;padding-left:1.2rem">
+      <li><span class="ipa">/y/</span> — o <span class="fr">u</span> de <span class="fr">tu, rue</span>: lábios em “u”, língua em “i”.</li>
+      <li><span class="ipa">/ʁ/</span> — o <span class="fr">r</span> gutural de <span class="fr">Paris</span>: lá no fundo, raspado.</li>
+      <li><span class="ipa">/ø/</span> e <span class="ipa">/œ/</span> — o <span class="fr">eu</span> de <span class="fr">deux, peur</span>: boca arredondada, vogal de frente.</li>
+      <li><span class="ipa">/ə/</span> — o <span class="fr">e</span> mudo de <span class="fr">le, je</span>: fraco, e some na fala rápida.</li>
+    </ol>
+  </div>
+
+  <div class="pull br">
+    <h3>Dois fenômenos que mudam o som das palavras juntas</h3>
+    <p style="margin:.2rem 0"><strong>Liaison:</strong> consoante final muda, que era silenciosa, “acorda” antes de vogal. <span class="fr">vous avez</span> → <span class="ipa">/vu.za.ve/</span> (o <span class="fr">s</span> vira <span class="ipa">/z/</span> e gruda no <span class="fr">avez</span>). <span class="fr">les amis</span> → <span class="ipa">/le.za.mi/</span>.</p>
+    <p style="margin:.2rem 0"><strong>Enchaînement:</strong> as palavras colam sem pausa — por isso o francês falado soa como um rio só. <span class="fr">il y a</span> → <span class="ipa">/i.lja/</span> → na fala vira <span class="ipa">/ja/</span> (“ya”, Lição 0005).</p>
+  </div>
+
+  <h2>Como ouvir cada som de verdade</h2>
+  <p>IPA é o mapa; o som tem que entrar pelo ouvido. Duas ferramentas grátis e definitivas:</p>
+  <ul>
+    <li><a href="https://forvo.com/languages/fr/" target="_blank">Forvo (francês)</a> — digita qualquer palavra e ouve <em>franceses nativos</em> pronunciando. Imbatível pra tirar dúvida pontual.</li>
+    <li><a href="https://www.internationalphoneticassociation.org/IPAcharts/inter_chart_2018/IPA_2018.html" target="_blank">Tabela oficial do IPA</a> — clica em cada símbolo e ouve o som puro.</li>
+  </ul>
+  <blockquote>Fluxo recomendado: viu uma transcrição na lição que não reconhece? Joga a palavra no Forvo, ouve 2-3 nativos, volta. Em uma semana os símbolos viram som automático na sua cabeça.</blockquote>
+
+  <ol class="refs" id="r-list">
+    <li>Mapeamento IPA→PT construído para falantes nativos de português brasileiro: ancora cada fonema francês no fonema PT mais próximo e isola os ~5 sons sem equivalente (/y ø œ ə ʁ/). Inventário fonológico do francês padrão.</li>
+    <li><a href="https://forvo.com/languages/fr/" target="_blank">Forvo</a>: banco de pronúncias por nativos. <a href="https://www.internationalphoneticassociation.org/" target="_blank">IPA oficial</a>: símbolos e áudios de referência.</li>
+  </ol>
+
+  <footer>
+    <strong>Cartão de consulta — não precisa decorar.</strong> Toda lição daqui pra frente traz a transcrição IPA nas frases-alvo; quando um símbolo travar, volta aqui.<br><br>
+    Ancorado na sua <a href="../MISSION.md">missão</a> · usado por todas as lições.
+  </footer>
+</div>
+</body>
+</html>

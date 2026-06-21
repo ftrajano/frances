@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conjugações — a máquina dos verbos franceses</title>
+<style>
+  :root{
+    --ink:#2b2724; --paper:#fbf7ef; --accent:#9a3b2e; --accent2:#2e5d63;
+    --rule:#d9cfc0; --soft:#6f675e; --good:#3f7d4e; --bad:#9a3b2e; --gold:#a8762e;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--paper); color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    line-height:1.55; margin:0; padding:3rem 1.2rem 5rem}
+  .wrap{max-width:46rem; margin:0 auto}
+  .kicker{font-size:.72rem; text-transform:uppercase; letter-spacing:.14em; color:var(--accent); margin:0 0 .4rem}
+  h1{font-size:1.9rem; font-weight:600; letter-spacing:-.015em; line-height:1.14; margin:0 0 .5rem}
+  .why{color:var(--soft); font-style:italic; margin:0 0 1.8rem; font-size:1.02rem}
+  h2{font-size:1.24rem; font-weight:600; margin:2.5rem 0 .6rem; letter-spacing:-.01em}
+  h3{font-size:1rem; font-weight:600; margin:1.3rem 0 .3rem; color:var(--accent2)}
+  p{margin:.6rem 0}
+  .fr{font-weight:600}
+  .ipa{color:var(--accent2); font-style:italic}
+  a{color:var(--accent)}
+  table{width:100%; border-collapse:collapse; margin:.5rem 0 1rem; font-size:.92rem}
+  th,td{text-align:left; padding:.4rem .55rem; border-bottom:1px solid var(--rule); vertical-align:top}
+  th{font-size:.68rem; text-transform:uppercase; letter-spacing:.06em; color:var(--soft); font-weight:600}
+  td.v{font-weight:600; color:var(--accent); white-space:nowrap}
+  td.nous{background:#eaf1f2}
+  th.nous{background:#eaf1f2; color:var(--accent2)}
+  .end{color:var(--accent); font-weight:700}
+  .stem{color:var(--accent2); font-weight:700}
+  blockquote{margin:1rem 0; padding:.2rem 0 .2rem 1.1rem; border-left:3px solid var(--accent2); font-style:italic; color:#4a443d}
+  .pull{background:#fff; border:1px solid var(--rule); border-left:4px solid var(--accent); padding:.9rem 1.1rem; border-radius:3px; margin:1.3rem 0}
+  .pull.key{border-left-color:var(--gold)}
+  .pull.br{border-left-color:var(--good)}
+  .pull h3{margin:.1rem 0 .4rem; color:var(--gold)}
+  .pull.br h3{color:var(--good)}
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin:1rem 0}
+  @media(max-width:620px){.grid2{grid-template-columns:1fr}}
+  .card{background:#fff; border:1px solid var(--rule); border-radius:5px; padding:.8rem 1rem}
+  .card h3{margin:.1rem 0 .4rem}
+  .mini{font-size:.9rem; width:100%}
+  .mini td{padding:.18rem .3rem; border:none}
+  .tag{display:inline-block; font-size:.6rem; text-transform:uppercase; letter-spacing:.05em; font-weight:700; color:#fff; background:var(--accent2); border-radius:3px; padding:.05rem .3rem; vertical-align:middle}
+  .tag.etre{background:var(--gold)}
+  footer{margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); font-size:.88rem; color:var(--soft)}
+  .refs{font-size:.8rem; color:var(--soft); margin-top:2rem}
+  .toc{font-size:.9rem; background:#f3ede2; border-radius:5px; padding:.8rem 1.1rem; margin:0 0 1.5rem}
+  .toc a{margin-right:1rem; white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Referência · Conjugações · o lugar de consultar</p>
+  <h1>A máquina dos verbos franceses</h1>
+  <p class="why">Cartão de consulta — não é pra decorar, é pra olhar quando travar no meio de uma frase. A ideia central: <strong>todo verbo francês é radical + terminação.</strong> As terminações são previsíveis por tempo (você aprende uma vez); o radical é o único curinga. Domine a máquina e você para de adivinhar.</p>
+
+  <div class="toc">
+    <strong>Atalhos:</strong>
+    <a href="#machine">A máquina</a>
+    <a href="#piliers">être &amp; avoir</a>
+    <a href="#imparfait">Imparfait (a regra)</a>
+    <a href="#pc">Passé composé</a>
+    <a href="#futur">Futur proche</a>
+    <a href="#tabela">Tabela dos essenciais</a>
+  </div>
+
+  <h2 id="machine">A máquina: radical + terminação</h2>
+  <p>Pega <span class="fr">parler</span>, tira o <span class="fr">-er</span> → radical <span class="stem">parl-</span>. Cola a terminação do tempo. Os três grupos regulares no <strong>presente</strong>:</p>
+  <table>
+    <tr><th></th><th>-ER (parler)</th><th>-IR (finir)</th><th>-RE (vendre)</th></tr>
+    <tr><td class="v">je</td><td>parl<span class="end">e</span></td><td>fin<span class="end">is</span></td><td>vend<span class="end">s</span></td></tr>
+    <tr><td class="v">tu</td><td>parl<span class="end">es</span></td><td>fin<span class="end">is</span></td><td>vend<span class="end">s</span></td></tr>
+    <tr><td class="v">il/elle/on</td><td>parl<span class="end">e</span></td><td>fin<span class="end">it</span></td><td>vend<span class="end">∅</span></td></tr>
+    <tr class="nous"><td class="v">nous</td><td>parl<span class="end">ons</span></td><td>fin<span class="end">issons</span></td><td>vend<span class="end">ons</span></td></tr>
+    <tr><td class="v">vous</td><td>parl<span class="end">ez</span></td><td>fin<span class="end">issez</span></td><td>vend<span class="end">ez</span></td></tr>
+    <tr><td class="v">ils/elles</td><td>parl<span class="end">ent</span></td><td>fin<span class="end">issent</span></td><td>vend<span class="end">ent</span></td></tr>
+  </table>
+  <p style="font-size:.88rem;color:var(--soft)">Os verbos irregulares (être, avoir, aller, faire, boire…) mudam o <em>radical</em> — mas as terminações puxam pra esses mesmos padrões. Eles estão na <a href="#tabela">tabela dos essenciais</a>.</p>
+
+  <h2 id="piliers">Os dois pilares: être &amp; avoir</h2>
+  <p>Tudo se apoia nestes dois — são os auxiliares do passé composé e os verbos mais frequentes da língua. Sabe estes dois de cor e metade da batalha está ganha:</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>être <span class="ipa">(ser/estar)</span></h3>
+      <table class="mini">
+        <tr><td class="v">je</td><td class="fr">suis</td><td class="v">nous</td><td class="fr">sommes</td></tr>
+        <tr><td class="v">tu</td><td class="fr">es</td><td class="v">vous</td><td class="fr">êtes</td></tr>
+        <tr><td class="v">il</td><td class="fr">est</td><td class="v">ils</td><td class="fr">sont</td></tr>
+      </table>
+      <p style="font-size:.82rem;color:var(--soft);margin:.3rem 0 0">imparfait: j'<span class="fr">étais</span> · particípio: <span class="fr">été</span></p>
+    </div>
+    <div class="card">
+      <h3>avoir <span class="ipa">(ter)</span></h3>
+      <table class="mini">
+        <tr><td class="v">j'</td><td class="fr">ai</td><td class="v">nous</td><td class="fr">avons</td></tr>
+        <tr><td class="v">tu</td><td class="fr">as</td><td class="v">vous</td><td class="fr">avez</td></tr>
+        <tr><td class="v">il</td><td class="fr">a</td><td class="v">ils</td><td class="fr">ont</td></tr>
+      </table>
+      <p style="font-size:.82rem;color:var(--soft);margin:.3rem 0 0">imparfait: j'<span class="fr">avais</span> · particípio: <span class="fr">eu</span></p>
+    </div>
+  </div>
+
+  <h2 id="imparfait">Imparfait — uma regra, sem desculpa</h2>
+  <p>É o tempo mais regular da língua, e onde você mais tropeçou. A regra é uma só:</p>
+  <div class="pull key">
+    <h3>A regra do nous</h3>
+    Pega a forma do <span class="fr">nous</span> no <strong>presente</strong>, tira o <span class="end">-ons</span>, cola as terminações do imparfait. <strong>Nenhuma exceção de radical, exceto être (ét-).</strong>
+  </div>
+  <p>Terminações do imparfait — <strong>iguais pra todo verbo do mundo</strong>:</p>
+  <table>
+    <tr><th>je</th><th>tu</th><th>il/on</th><th>nous</th><th>vous</th><th>ils</th></tr>
+    <tr><td class="end">-ais</td><td class="end">-ais</td><td class="end">-ait</td><td class="end">-ions</td><td class="end">-iez</td><td class="end">-aient</td></tr>
+  </table>
+  <h3>Por que isso mata o seu "boivais"</h3>
+  <table>
+    <tr><th>Verbo</th><th class="nous">nous (presente)</th><th>radical</th><th>imparfait (je)</th></tr>
+    <tr><td class="v">parler</td><td class="nous">nous <span class="stem">parl</span>ons</td><td class="stem">parl-</td><td class="fr">je parlais</td></tr>
+    <tr><td class="v">faire</td><td class="nous">nous <span class="stem">fais</span>ons</td><td class="stem">fais-</td><td class="fr">je faisais</td></tr>
+    <tr><td class="v">prendre</td><td class="nous">nous <span class="stem">pren</span>ons</td><td class="stem">pren-</td><td class="fr">je prenais</td></tr>
+    <tr><td class="v">voir</td><td class="nous">nous <span class="stem">voy</span>ons</td><td class="stem">voy-</td><td class="fr">je voyais</td></tr>
+    <tr style="background:#fbf1e3"><td class="v">boire</td><td class="nous">nous <span class="stem">buv</span>ons</td><td class="stem">buv-</td><td class="fr">je <strong>buvais</strong></td></tr>
+  </table>
+  <div class="pull br">
+    <h3>🧠 Gancho pro boire</h3>
+    O particípio é <span class="fr">j'ai <strong>bu</strong></span> (eu bebi). Guarda o <strong>"bu"</strong>: nous <strong>bu</strong>vons, je <strong>bu</strong>vais, j'ai <strong>bu</strong>. O <span class="fr">boi-</span> só aparece em <span class="fr">je bois, tu bois, il boit, ils boivent</span> (singular + "ils"). No resto: <strong>bu-</strong>.
+  </div>
+
+  <h2 id="pc">Passé composé — auxiliar + particípio</h2>
+  <p>Montagem: <span class="fr">avoir</span> (ou <span class="fr">être</span>) no presente + <strong>particípio passado</strong>. <span class="fr">j'ai pris</span>, <span class="fr">j'ai bu</span>, <span class="fr">je suis allé</span>.</p>
+  <h3>Quando o auxiliar é être <span class="tag etre">être</span></h3>
+  <p>A maioria usa <span class="fr">avoir</span>. Usam <span class="fr">être</span> (e o particípio concorda: allé/allée/allés): os verbos de <strong>movimento/mudança de estado</strong> — <span class="fr">aller, venir, partir, sortir, entrer, arriver, rester, tomber, naître, mourir, monter, descendre, retourner, passer</span> — e <strong>todos os reflexivos</strong> (se laver → je me suis lavé).</p>
+  <blockquote>Regra prática: se o verbo é você indo/vindo/nascendo/morrendo/ficando (ou um reflexivo), o auxiliar é <span class="fr">être</span>. Quase todo o resto é <span class="fr">avoir</span>.</blockquote>
+
+  <h2 id="futur">Futur proche — o atalho da viagem</h2>
+  <p>Pra falar do futuro em conversa, esqueça o futur simple por enquanto. Use <span class="fr">aller</span> (presente) + <strong>infinitivo</strong> — igualzinho ao "vou fazer" do português:</p>
+  <table>
+    <tr><td class="v">je vais</td><td class="fr">je vais prendre un café</td><td>vou pegar um café</td></tr>
+    <tr><td class="v">on va</td><td class="fr">on va visiter le musée</td><td>a gente vai visitar o museu</td></tr>
+    <tr><td class="v">nous allons</td><td class="fr">nous allons partir demain</td><td>vamos partir amanhã</td></tr>
+  </table>
+  <div class="pull">
+    <strong>E o <span class="fr">je voudrais</span> da Lição 0005?</strong> É o <strong>condicional</strong> de <span class="fr">vouloir</span>. A receita: infinitivo + terminações do imparfait. <span class="fr">voudr-</span> + <span class="end">-ais</span> = <span class="fr">je voudrais</span> ("eu queria"). Mesma lógica do <span class="fr">j'aimerais</span> (eu gostaria), <span class="fr">je pourrais</span> (eu poderia).
+  </div>
+
+  <h2 id="tabela">Tabela dos verbos essenciais</h2>
+  <p>Os irregulares de alta frequência. A coluna <span class="nous" style="padding:.1rem .3rem">nous</span> é a mais importante: é a chave do imparfait (radical = nous − ons). <span class="tag etre">être</span> = usa être no passé composé.</p>
+  <table>
+    <tr><th>Infinitivo</th><th>je (presente)</th><th class="nous">nous (presente)</th><th>imparfait (je)</th><th>particípio</th></tr>
+    <tr><td class="v">être</td><td>suis</td><td class="nous">sommes</td><td class="fr">étais <span style="color:var(--soft);font-weight:400">(exceção!)</span></td><td>été</td></tr>
+    <tr><td class="v">avoir</td><td>ai</td><td class="nous">avons</td><td class="fr">avais</td><td>eu</td></tr>
+    <tr><td class="v">aller <span class="tag etre">être</span></td><td>vais</td><td class="nous">allons</td><td class="fr">allais</td><td>allé</td></tr>
+    <tr><td class="v">faire</td><td>fais</td><td class="nous">faisons</td><td class="fr">faisais</td><td>fait</td></tr>
+    <tr><td class="v">prendre</td><td>prends</td><td class="nous">prenons</td><td class="fr">prenais</td><td>pris</td></tr>
+    <tr><td class="v">pouvoir</td><td>peux</td><td class="nous">pouvons</td><td class="fr">pouvais</td><td>pu</td></tr>
+    <tr><td class="v">vouloir</td><td>veux</td><td class="nous">voulons</td><td class="fr">voulais</td><td>voulu</td></tr>
+    <tr><td class="v">devoir</td><td>dois</td><td class="nous">devons</td><td class="fr">devais</td><td>dû</td></tr>
+    <tr><td class="v">savoir</td><td>sais</td><td class="nous">savons</td><td class="fr">savais</td><td>su</td></tr>
+    <tr><td class="v">voir</td><td>vois</td><td class="nous">voyons</td><td class="fr">voyais</td><td>vu</td></tr>
+    <tr><td class="v">venir <span class="tag etre">être</span></td><td>viens</td><td class="nous">venons</td><td class="fr">venais</td><td>venu</td></tr>
+    <tr style="background:#fbf1e3"><td class="v">boire</td><td>bois</td><td class="nous">buvons</td><td class="fr">buvais</td><td>bu</td></tr>
+    <tr><td class="v">dire</td><td>dis</td><td class="nous">disons</td><td class="fr">disais</td><td>dit</td></tr>
+    <tr><td class="v">connaître</td><td>connais</td><td class="nous">connaissons</td><td class="fr">connaissais</td><td>connu</td></tr>
+    <tr><td class="v">mettre</td><td>mets</td><td class="nous">mettons</td><td class="fr">mettais</td><td>mis</td></tr>
+    <tr><td class="v">partir <span class="tag etre">être</span></td><td>pars</td><td class="nous">partons</td><td class="fr">partais</td><td>parti</td></tr>
+    <tr><td class="v">sortir <span class="tag etre">être</span></td><td>sors</td><td class="nous">sortons</td><td class="fr">sortais</td><td>sorti</td></tr>
+    <tr><td class="v">lire</td><td>lis</td><td class="nous">lisons</td><td class="fr">lisais</td><td>lu</td></tr>
+    <tr><td class="v">écrire</td><td>écris</td><td class="nous">écrivons</td><td class="fr">écrivais</td><td>écrit</td></tr>
+  </table>
+  <p style="font-size:.88rem;color:var(--soft)">Repare: em quase todos, o <span class="nous" style="padding:.1rem .3rem">nous</span> e o imparfait batem certinho (devons→devais, voyons→voyais, buvons→buvais). A única que quebra a regra é <span class="fr">être</span>. Se você sabe o nous, você sabe o imparfait.</p>
+
+  <div class="pull">
+    <strong>Precisa de um verbo que não está aqui?</strong> Joga em <a href="https://conjugator.reverso.net/conjugation-french.html" target="_blank">Reverso Conjugaison</a> ou <a href="https://www.larousse.fr/conjugaison" target="_blank">Larousse</a> — conjugação completa de qualquer verbo francês, de graça. Este cartão cobre os que você mais vai usar; esses sites cobrem o resto.
+  </div>
+
+  <ol class="refs" id="r-list">
+    <li>Sistema de conjugação do francês: radical + terminação; terminações do imparfait invariáveis (-ais/-ais/-ait/-ions/-iez/-aient) com radical = forma do nous no presente menos -ons (única exceção être → ét-). Auxiliares do passé composé (être para verbos de movimento/mudança de estado + reflexivos; avoir para o resto).</li>
+    <li>Conjugadores de referência: <a href="https://conjugator.reverso.net/conjugation-french.html" target="_blank">Reverso</a>, <a href="https://www.larousse.fr/conjugaison" target="_blank">Larousse</a>.</li>
+  </ol>
+
+  <footer>
+    <strong>Cartão de consulta — volte sempre que travar.</strong> Ligado às lições <a href="../lessons/0004-imparfait-passe-compose.html">0004 (imparfait/PC)</a> e <a href="../lessons/0005-au-comptoir.html">0005 (je voudrais)</a>.<br><br>
+    Ancorado na sua <a href="../MISSION.md">missão</a> · pronúncia: <a href="pronunciation-ipa.html">chave IPA</a> · preposições dos verbos: <a href="verb-prepositions.html">régence</a>.
+  </footer>
+</div>
+</body>
+</html>

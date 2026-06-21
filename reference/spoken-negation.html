@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Referência — A negação na fala</title>
+<style>
+  :root{
+    --ink:#2b2724; --paper:#fbf7ef; --accent:#9a3b2e; --accent2:#2e5d63;
+    --rule:#d9cfc0; --soft:#6f675e;
+  }
+  *{box-sizing:border-box}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    line-height:1.5; margin:0; padding:3rem 1.2rem 5rem;
+  }
+  .wrap{max-width:46rem; margin:0 auto}
+  h1{font-size:1.7rem; font-weight:600; letter-spacing:-.01em; margin:0 0 .2rem}
+  .sub{color:var(--soft); font-style:italic; margin:0 0 2rem}
+  h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.09em;
+     color:var(--accent); border-bottom:1px solid var(--rule); padding-bottom:.3rem; margin:2.4rem 0 1rem}
+  table{width:100%; border-collapse:collapse; margin:.4rem 0 1rem; font-size:.97rem}
+  th,td{text-align:left; padding:.42rem .6rem; border-bottom:1px solid var(--rule); vertical-align:top}
+  th{font-size:.72rem; text-transform:uppercase; letter-spacing:.07em; color:var(--soft); font-weight:600}
+  .fr{font-weight:600}
+  .ipa{color:var(--accent2); font-style:italic}
+  .pt{color:var(--soft)}
+  .strike{color:#b6a89a; text-decoration:line-through}
+  .card{background:#fff; border:1px solid var(--rule); border-left:4px solid var(--accent2);
+        padding:.9rem 1.1rem; margin:1.1rem 0; border-radius:3px}
+  .card.warn{border-left-color:var(--accent)}
+  .tag{display:inline-block; font-size:.68rem; text-transform:uppercase; letter-spacing:.08em;
+       background:var(--accent2); color:#fff; padding:.1rem .45rem; border-radius:3px; vertical-align:middle}
+  code{background:#f0e9dc; padding:.05rem .3rem; border-radius:3px; font-size:.92em}
+  footer{margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); font-size:.85rem; color:var(--soft)}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>A negação na fala</h1>
+  <p class="sub">Cartão de referência · negação no francês falado · o <span class="strike">ne</span> que some</p>
+
+  <h2>A regra que muda tudo</h2>
+  <div class="card">
+    No francês falado informal, <strong>o <span class="strike">ne</span> some.</strong>
+    A negação é carregada inteiramente pela <em>segunda</em> palavra
+    (<span class="fr">pas, plus, jamais, rien, personne…</span>).
+    Seu ouvido tem que aprender a ouvir a negação <strong>depois</strong> do verbo, não antes.
+  </div>
+
+  <h2>Como soa de verdade</h2>
+  <table>
+    <tr><th>Escrito / formal</th><th>O que o parisiense diz</th><th>Som</th><th>Português</th></tr>
+    <tr><td><span class="strike">Je ne</span> sais <span class="fr">pas</span></td><td class="fr">(je) sais pas</td><td class="ipa">"ché pa / chê pa"</td><td class="pt">sei lá / não sei</td></tr>
+    <tr><td>Il <span class="strike">n'</span>y a <span class="fr">pas</span> de…</td><td class="fr">y a pas d'…</td><td class="ipa">"iá pa d'"</td><td class="pt">não tem…</td></tr>
+    <tr><td>Ce <span class="strike">n'</span>est <span class="fr">pas</span></td><td class="fr">c'est pas</td><td class="ipa">"sé pa"</td><td class="pt">não é</td></tr>
+    <tr><td>Je <span class="strike">ne</span> peux <span class="fr">pas</span></td><td class="fr">je peux pas</td><td class="ipa">"j'pe pa"</td><td class="pt">não posso</td></tr>
+    <tr><td>Je <span class="strike">n'</span>ai <span class="fr">plus</span> de…</td><td class="fr">j'ai plus de…</td><td class="ipa">"jé plu d'"</td><td class="pt">não tenho mais…</td></tr>
+    <tr><td>Il <span class="strike">n'</span>y a <span class="fr">rien</span></td><td class="fr">y a rien</td><td class="ipa">"iá riã"</td><td class="pt">não tem nada</td></tr>
+  </table>
+
+  <h2>As palavras de negação (são elas que carregam o sentido)</h2>
+  <table>
+    <tr><th>Palavra</th><th>Significa</th><th>Exemplo falado</th></tr>
+    <tr><td class="fr">pas</td><td>não</td><td>j'aime pas <span class="pt">— não gosto</span></td></tr>
+    <tr><td class="fr">plus</td><td>não mais / não... mais</td><td>j'ai plus faim <span class="pt">— não estou mais com fome</span></td></tr>
+    <tr><td class="fr">jamais</td><td>nunca</td><td>je vais jamais là-bas <span class="pt">— nunca vou lá</span></td></tr>
+    <tr><td class="fr">rien</td><td>nada</td><td>j'ai rien dit <span class="pt">— não disse nada</span></td></tr>
+    <tr><td class="fr">personne</td><td>ninguém</td><td>y a personne <span class="pt">— não tem ninguém</span></td></tr>
+    <tr><td class="fr">que</td><td>só / apenas (não é negação de verdade)</td><td>j'ai que dix euros <span class="pt">— só tenho 10 euros</span></td></tr>
+  </table>
+
+  <h2 id="plus-trap">A armadilha do <span class="fr">plus</span> <span class="tag">ouça o S</span></h2>
+  <div class="card warn">
+    <code>plus</code> são duas palavras opostas dependendo do <strong>-s</strong> final:
+    <ul>
+      <li><strong>negativo</strong> = <em>não mais</em>: o <strong>-s é mudo</strong> → <span class="ipa">"plu"</span>. <br><span class="fr">J'en veux plus</span> <span class="ipa">("plu")</span> = não quero mais.</li>
+      <li><strong>positivo</strong> = <em>mais</em>: o <strong>-s é pronunciado</strong> → <span class="ipa">"plus(s)"</span>. <br><span class="fr">J'en veux plus</span> <span class="ipa">("pluss")</span> = quero mais.</li>
+    </ul>
+    Mesmas letras. Sentido oposto. Só o som diferencia.
+  </div>
+
+  <h2>🇧🇷 Contraste com o português</h2>
+  <div class="card">
+    O português nega com <strong>uma</strong> palavra antes do verbo: <em>não falo</em>.
+    O francês historicamente dividiu a negação em <strong>duas</strong> — e a primeira palavra
+    (<span class="strike">ne</span>) está morrendo na fala. Então o francês falado está voltando
+    para a negação de <strong>uma</strong> palavra só, mas com a palavra <strong>depois</strong> do verbo:
+    <span class="fr">je parle pas</span>. Treine o ouvido a esperar por ela.
+  </div>
+
+  <h2>🌍 Pelo mundo francófono</h2>
+  <table>
+    <tr><th>Variedade</th><th>Quantas vezes o <span class="fr">ne</span> sobrevive na fala</th></tr>
+    <tr><td>Francês do Québec</td><td>~1,5% — praticamente extinto</td></tr>
+    <tr><td>Francês suíço informal</td><td>~2,5%</td></tr>
+    <tr><td>Paris (anos 1990)</td><td>~8% — e caindo</td></tr>
+  </table>
+  <p class="pt" style="font-size:.85rem">Fonte: corpora sociolinguísticos; ver citações da lição.</p>
+
+  <footer>
+    Acompanha a <a href="../lessons/0001-the-disappearing-ne.html">Lição 0001 — O <span class="strike">ne</span> que some</a>.
+    Dúvida sobre qualquer coisa aqui? Pergunta pro teu professor (eu).
+  </footer>
+</div>
+</body>
+</html>
