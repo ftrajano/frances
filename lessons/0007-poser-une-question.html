@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lição 0007 — como perguntar: três formas e a que você usa falando</title>
+<style>
+  :root{
+    --ink:#2b2724; --paper:#fbf7ef; --accent:#9a3b2e; --accent2:#2e5d63;
+    --rule:#d9cfc0; --soft:#6f675e; --good:#3f7d4e; --bad:#9a3b2e; --gold:#a8762e;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--paper); color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    line-height:1.62; margin:0; padding:3rem 1.2rem 5rem}
+  .wrap{max-width:42rem; margin:0 auto}
+  .kicker{font-size:.72rem; text-transform:uppercase; letter-spacing:.14em; color:var(--accent); margin:0 0 .4rem}
+  h1{font-size:1.95rem; font-weight:600; letter-spacing:-.015em; line-height:1.12; margin:0 0 .5rem}
+  .why{color:var(--soft); font-style:italic; margin:0 0 1.6rem; font-size:1.02rem}
+  h2{font-size:1.26rem; font-weight:600; margin:2.6rem 0 .7rem; letter-spacing:-.01em}
+  p{margin:.7rem 0}
+  .fr{font-weight:600}
+  .ipa{color:var(--accent2); font-style:italic; font-family:"Gentium Plus","Charis SIL","Iowan Old Style",serif}
+  blockquote{margin:1.2rem 0; padding:.2rem 0 .2rem 1.1rem; border-left:3px solid var(--accent2); font-style:italic; color:#4a443d}
+  a{color:var(--accent)}
+  sup a{text-decoration:none}
+  table{width:100%; border-collapse:collapse; margin:.6rem 0 1rem; font-size:.95rem}
+  th,td{text-align:left; padding:.45rem .6rem; border-bottom:1px solid var(--rule); vertical-align:top}
+  th{font-size:.72rem; text-transform:uppercase; letter-spacing:.07em; color:var(--soft); font-weight:600}
+  .ladder{counter-reset:step; margin:1.2rem 0}
+  .rung{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:.9rem 1.1rem 1rem 3rem; margin:.7rem 0; position:relative}
+  .rung::before{counter-increment:step; content:counter(step); position:absolute; left:.85rem; top:.95rem;
+    width:1.5rem; height:1.5rem; background:var(--accent2); color:#fff; border-radius:50%; text-align:center;
+    line-height:1.5rem; font-size:.85rem; font-weight:700}
+  .rung h3{margin:0 0 .2rem; font-size:1.08rem}
+  .rung .lvl{font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:700}
+  .rung.r1{border-left:4px solid var(--good)} .rung.r1 .lvl{color:var(--good)}
+  .rung.r2{border-left:4px solid var(--accent2)} .rung.r2 .lvl{color:var(--accent2)}
+  .rung.r3{border-left:4px solid var(--gold)} .rung.r3 .lvl{color:var(--gold)}
+  .pull{background:#fff; border:1px solid var(--rule); border-left:4px solid var(--accent); padding:1rem 1.2rem; border-radius:3px; margin:1.4rem 0}
+  .pull.br{border-left-color:var(--good)}
+  .pull.gold{border-left-color:var(--gold)}
+  .kit{background:#fff; border:1px solid var(--rule); border-radius:5px; padding:.5rem 1.1rem; margin:1.3rem 0}
+  .kit .row{display:flex; justify-content:space-between; gap:1rem; padding:.5rem 0; border-bottom:1px solid var(--rule); align-items:baseline}
+  .kit .row:last-child{border-bottom:none}
+  .kit .fr{flex:1}
+  .kit .pt{color:var(--soft); font-size:.88rem; white-space:nowrap}
+  .quiz{background:#fff; border:1px solid var(--rule); border-radius:5px; padding:1.1rem 1.2rem; margin:1.3rem 0}
+  .quiz .q{font-weight:600; margin:0 0 .8rem}
+  .opt{display:block; width:100%; text-align:left; font:inherit; cursor:pointer; background:var(--paper);
+       border:1px solid var(--rule); border-radius:4px; padding:.55rem .8rem; margin:.4rem 0; transition:.15s}
+  .opt:hover{border-color:var(--accent2)}
+  .opt.correct{background:#eaf3ec; border-color:var(--good); color:var(--good); font-weight:600}
+  .opt.wrong{background:#f6ebe9; border-color:var(--bad); color:var(--bad)}
+  .fb{font-size:.92rem; margin:.6rem 0 0; min-height:1.1rem; color:var(--soft)}
+  .fb.show{color:var(--ink)}
+  .progress{font-size:.78rem; color:var(--soft); text-transform:uppercase; letter-spacing:.08em; margin-top:.4rem}
+  .src{background:#f3ede2; border-radius:5px; padding:1rem 1.2rem; margin:2.2rem 0; font-size:.95rem}
+  .src b{color:var(--accent)}
+  footer{margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); font-size:.88rem; color:var(--soft)}
+  .refs{font-size:.8rem; color:var(--soft); margin-top:2rem}
+  .refs li{margin:.25rem 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Lição 0007 · Gramática-arquitetura + fala · perguntar</p>
+  <h1>Como perguntar — três jeitos, e o que você usa de verdade</h1>
+  <p class="why">Até aqui você afirmou e respondeu. Mas em trânsito você vai <strong>perguntar</strong> o tempo todo — onde fica, quanto custa, que horas sai. O francês tem três formas de fazer uma pergunta, e elas formam uma escada do <em>falado</em> ao <em>formal</em>. A boa notícia: a forma de baixo, a mais usada na rua, é <strong>idêntica ao português</strong> — você só levanta a voz.</p>
+
+  <p style="font-size:.9rem;color:var(--soft);background:#f3ede2;border-radius:4px;padding:.7rem .9rem;margin:0 0 2rem">📣 <strong>Pronúncia:</strong> frases-alvo com <span class="ipa">/IPA/</span>. Decoder na <a href="../reference/pronunciation-ipa.html">chave de pronúncia</a>.</p>
+
+  <h2>Três formas, da rua ao formal</h2>
+  <p>Mesma pergunta — « você vem? » — nos três registros. Repare que é a <em>mesma</em> ideia, só com mais cerimônia conforme sobe:</p>
+  <div class="ladder">
+    <div class="rung r1">
+      <div class="lvl">o que você mais usa falando</div>
+      <h3>1. Entonação — só levante a voz</h3>
+      <p style="margin:.3rem 0 0">Ordem normal de afirmação + tom subindo no fim. <span class="fr">Tu viens ?</span> <span class="ipa">/ty vjɛ̃/</span> · <span class="fr">C'est ouvert ?</span> <span class="ipa">/sɛ.t‿u.vɛʁ/</span> · <span class="fr">Vous acceptez la carte ?</span> Nada muda na frase — só a melodia. <strong>É assim que se pergunta na conversa real.</strong></p>
+    </div>
+    <div class="rung r2">
+      <div class="lvl">o curinga seguro — funciona sempre</div>
+      <h3>2. <span class="fr">Est-ce que</span> — parafuse na frente</h3>
+      <p style="margin:.3rem 0 0">Pega a afirmação e cola <span class="fr">est-ce que</span> <span class="ipa">/ɛs.kə/</span> na frente. <span class="fr">Est-ce que tu viens ?</span> <span class="ipa">/ɛs.kə ty vjɛ̃/</span> O resto da frase fica <em>intacto</em>, na ordem normal. Não exige nenhuma ginástica. Serve na fala e na escrita, do café à reunião. <strong>Seu cavalo de batalha.</strong></p>
+    </div>
+    <div class="rung r3">
+      <div class="lvl">formal / escrito — não force</div>
+      <h3>3. Inversão — vira o verbo e o sujeito</h3>
+      <p style="margin:.3rem 0 0">Inverte sujeito e verbo, com hífen: <span class="fr">Viens-tu ?</span> · <span class="fr">Avez-vous une réservation ?</span> Soa culto, é mais de escrita e de situações formais. Você <em>não precisa</em> produzir isto — mas reconheça, e guarde algumas <strong>congeladas</strong> que são do dia a dia (logo abaixo).</p>
+    </div>
+  </div>
+  <div class="pull br">
+    <strong>🇧🇷 Sua vantagem:</strong> a forma 1 é o português puro. « Você vem? », « Tá aberto? », « Aceita cartão? » — você nunca inverte nada em português, só sobe o tom. O francês falado faz <em>igual</em>. Então, na dúvida, na rua: <strong>fala a frase normal e levanta a voz.</strong> Sempre funciona. A forma 2 (<span class="fr">est-ce que</span>) é o upgrade de segurança quando quer soar mais claro.
+  </div>
+
+  <h2>As inversões congeladas que valem decorar</h2>
+  <p>Apesar de a inversão ser formal, umas poucas são tão comuns que viraram bloco fixo — você usa sem pensar na gramática:</p>
+  <table>
+    <tr><th>Francês</th><th>IPA</th><th>Português</th></tr>
+    <tr><td class="fr">Comment allez-vous ?</td><td class="ipa">/kɔ.mɑ̃.ta.le.vu/</td><td>Como vai? (formal)</td></tr>
+    <tr><td class="fr">Quelle heure est-il ?</td><td class="ipa">/kɛl œʁ ɛ.til/</td><td>Que horas são?</td></tr>
+    <tr><td class="fr">Puis-je… ?</td><td class="ipa">/pɥi.ʒə/</td><td>Posso…? (educadíssimo)</td></tr>
+    <tr><td class="fr">Avez-vous… ?</td><td class="ipa">/a.ve.vu/</td><td>O senhor tem…?</td></tr>
+  </table>
+
+  <h2>As palavras de pergunta — e a manha falada de jogar pro fim</h2>
+  <p>Pra perguntar conteúdo (não só sim/não), você precisa das palavras interrogativas. Aqui estão, já dentro de perguntas de viagem — não como lista solta:</p>
+  <table>
+    <tr><th>Palavra</th><th>Numa pergunta real</th><th>Sentido</th></tr>
+    <tr><td class="fr">où <span class="ipa">/u/</span></td><td class="fr">Où est la gare ?</td><td>Onde fica a estação?</td></tr>
+    <tr><td class="fr">quand <span class="ipa">/kɑ̃/</span></td><td class="fr">Le train part quand ?</td><td>Quando o trem sai?</td></tr>
+    <tr><td class="fr">comment <span class="ipa">/kɔ.mɑ̃/</span></td><td class="fr">Comment ça marche ?</td><td>Como funciona?</td></tr>
+    <tr><td class="fr">combien <span class="ipa">/kɔ̃.bjɛ̃/</span></td><td class="fr">C'est combien ?</td><td>Quanto é?</td></tr>
+    <tr><td class="fr">pourquoi <span class="ipa">/puʁ.kwa/</span></td><td class="fr">Pourquoi c'est fermé ?</td><td>Por que está fechado?</td></tr>
+    <tr><td class="fr">qui <span class="ipa">/ki/</span></td><td class="fr">C'est qui ?</td><td>Quem é?</td></tr>
+    <tr><td class="fr">quel/quelle <span class="ipa">/kɛl/</span></td><td class="fr">À quelle heure ?</td><td>A que horas?</td></tr>
+  </table>
+  <div class="pull gold">
+    <strong>A manha que ninguém te conta:</strong> na fala casual, a palavra de pergunta costuma ir pro <strong>fim</strong> da frase, com entonação. Em vez do formal <span class="fr">Où vas-tu ?</span>, o francês na rua diz <span class="fr">Tu vas où ?</span> <span class="ipa">/ty va u/</span>. Mesma coisa: <span class="fr">C'est combien ?</span>, <span class="fr">Il part quand ?</span>, <span class="fr">Tu fais quoi ?</span>. Pra você é fácil — é a frase normal + a palavrinha no fim + tom subindo. Soa nativo na hora.
+  </div>
+
+  <h2>O caso <span class="fr">que</span> vs <span class="fr">quoi</span> ("o quê")</h2>
+  <p>Os dois querem dizer "o quê", mas em lugares diferentes:</p>
+  <table>
+    <tr><th>Posição</th><th>Forma</th><th>Exemplo</th></tr>
+    <tr><td>com est-ce que (neutro)</td><td class="fr">qu'est-ce que</td><td class="fr">Qu'est-ce que tu veux ? <span class="ipa">/kɛs.kə ty vø/</span></td></tr>
+    <tr><td>no fim, falado</td><td class="fr">quoi</td><td class="fr">Tu veux quoi ? <span class="ipa">/ty vø kwa/</span></td></tr>
+    <tr><td>antes do verbo (formal)</td><td class="fr">que</td><td class="fr">Que veux-tu ?</td></tr>
+  </table>
+  <p>Na prática falada, você vai viver entre <span class="fr">qu'est-ce que…</span> (início) e <span class="fr">…quoi ?</span> (fim). O <span class="fr">que</span> sozinho na frente é o mais formal dos três.</p>
+
+  <h2>Seu kit de perguntas de viagem</h2>
+  <p>As que você vai usar em setembro, prontas. Decora o bloco inteiro — cada uma é uma porta que abre:</p>
+  <div class="kit">
+    <div class="row"><span class="fr">Excusez-moi, où est… ? <span class="ipa">/ɛk.sky.ze.mwa u ɛ/</span></span><span class="pt">Com licença, onde fica…?</span></div>
+    <div class="row"><span class="fr">C'est combien ? / Ça coûte combien ?</span><span class="pt">Quanto é? / Quanto custa?</span></div>
+    <div class="row"><span class="fr">À quelle heure part le train ?</span><span class="pt">A que horas sai o trem?</span></div>
+    <div class="row"><span class="fr">Est-ce qu'il y a… ? <span class="ipa">/ɛs.kil.ja/</span></span><span class="pt">Tem…? / Existe…?</span></div>
+    <div class="row"><span class="fr">Vous avez… ?</span><span class="pt">Vocês têm…?</span></div>
+    <div class="row"><span class="fr">C'est par où ? <span class="ipa">/sɛ paʁ u/</span></span><span class="pt">É por onde? (que direção?)</span></div>
+    <div class="row"><span class="fr">Vous pouvez m'aider ?</span><span class="pt">Pode me ajudar?</span></div>
+  </div>
+
+  <h2>Agora pergunte</h2>
+  <p>Cinco situações de viagem. Em cada uma, escolha a pergunta que um francês realmente faria.</p>
+  <div class="quiz" id="quiz"></div>
+
+  <div class="src">
+    <b>Fonte pra ler/conferir:</b>
+    <a href="https://www.lawlessfrench.com/grammar/asking-questions/" target="_blank">Lawless French — Asking questions</a> (as três formas, com os registros).
+    Pra <em>ouvir</em> perguntas reais na rua (com a palavra no fim, entonação viva): <a href="https://www.youtube.com/@EasyFrench" target="_blank">Easy French</a> — as entrevistas de rua são pura pergunta autêntica.<br>
+    <span style="font-size:.85rem;color:var(--soft)">Exercício: num vídeo do Easy French, conte quantas perguntas usam <span class="fr">est-ce que</span> vs só entonação. Você vai ver a entonação ganhar de longe — é a prova de que a forma 1 domina a fala.</span>
+  </div>
+
+  <ol class="refs" id="r-list">
+    <li id="r1">Três registros de pergunta em francês — entonação (oral, informal), <span class="fr">est-ce que</span> (neutro, universal), inversão (formal/escrito): estrutura padrão, documentada (ex.: <a href="https://www.lawlessfrench.com/grammar/asking-questions/" target="_blank">Lawless French</a>). Na língua falada, entonação e <span class="fr">est-ce que</span> predominam; inversão é minoritária fora de fórmulas fixas.</li>
+    <li id="r2">Deslocamento da palavra interrogativa para o fim na fala casual (<span class="fr">Tu vas où ?</span>, <span class="fr">C'est combien ?</span>) e o par <span class="fr">qu'est-ce que</span>/<span class="fr">quoi</span>: traços do francês oral corrente. Paralelo ao português, que também forma perguntas sim/não por entonação sem inversão.</li>
+  </ol>
+
+  <footer>
+    <strong>Continua sendo sua conversa.</strong> Quer treinar perguntas comigo (eu te dou a situação, você formula), seguir pro próximo cenário falado (restaurante, pegar trem/metrô), ou outra coisa? Só dizer.<br><br>
+    Ancorada na sua <a href="../MISSION.md">missão</a> · anterior: <a href="0006-le-francais-pluriel.html">o francês não é um só</a> · pronúncia: <a href="../reference/pronunciation-ipa.html">chave IPA</a>.
+  </footer>
+</div>
+
+<script>
+const QUESTIONS = [
+  {
+    q: "Na rua, do jeito mais natural e falado, como você pergunta a um desconhecido «você está indo pra onde?» (digamos, conferindo se é a mesma direção)?",
+    opts: ["Où allez-vous ?", "Vous allez où ?", "Est-ce où vous allez ?", "Où est-ce vous allez ?"],
+    correct: 1,
+    fb: "Na fala casual a palavra de pergunta vai pro FIM: « Vous allez où ? » — frase normal + 'où' no fim + tom subindo. « Où allez-vous ? » (inversão) está certo mas é mais formal."
+  },
+  {
+    q: "Você quer perguntar «vocês aceitam cartão?» de um jeito seguro, claro, que funciona em qualquer balcão. Qual escolher?",
+    opts: ["Acceptez-vous la carte ?", "Est-ce que vous acceptez la carte ?", "Vous la carte acceptez ?", "Que vous acceptez la carte ?"],
+    correct: 1,
+    fb: "« Est-ce que » + frase na ordem normal = o curinga seguro. « Acceptez-vous… » (inversão) também é correto, porém mais formal. A entonação pura (« Vous acceptez la carte ? ») também funcionaria."
+  },
+  {
+    q: "Qual destas é uma inversão CONGELADA, que se usa no dia a dia mesmo sendo técnica­mente formal?",
+    opts: ["Manges-tu ?", "Quelle heure est-il ?", "Viens-tu ?", "Pars-tu ?"],
+    correct: 1,
+    fb: "« Quelle heure est-il ? » (que horas são?) é um bloco fixo do cotidiano. As outras inversões soam livrescas na fala — ali você usaria entonação ou est-ce que."
+  },
+  {
+    q: "No restaurante, você quer dizer «o que você quer?» pro seu amigo, jeito falado e relaxado. Qual soa mais natural?",
+    opts: ["Que veux-tu ?", "Tu veux quoi ?", "Quoi tu veux ?", "Est-ce que quoi tu veux ?"],
+    correct: 1,
+    fb: "Falado e relaxado: « Tu veux quoi ? » — 'quoi' no fim. « Qu'est-ce que tu veux ? » seria o neutro. « Que veux-tu ? » é o formal/escrito. 'Quoi' nunca vem no começo."
+  },
+  {
+    q: "Você está perdido e quer perguntar a alguém «com licença, onde fica a estação?». A abertura educada é:",
+    opts: ["Pardon, où la gare ?", "Excusez-moi, où est la gare ?", "Hé, la gare où ?", "S'il vous plaît, gare ?"],
+    correct: 1,
+    fb: "« Excusez-moi, où est la gare ? » — abertura educada (excusez-moi) + pergunta clara com verbo (où EST). Pra abordar um estranho, vale a forma completa; 'où la gare?' sem verbo soa truncado."
+  }
+];
+const quiz = document.getElementById('quiz');
+let done = 0;
+QUESTIONS.forEach((item, qi) => {
+  const block = document.createElement('div');
+  const qp = document.createElement('p'); qp.className='q'; qp.textContent=(qi+1)+'. '+item.q; block.appendChild(qp);
+  const fb = document.createElement('p'); fb.className='fb';
+  item.opts.forEach((opt, oi) => {
+    const b = document.createElement('button'); b.className='opt'; b.textContent=opt;
+    b.onclick = () => {
+      if (b.dataset.locked) return;
+      Array.from(block.querySelectorAll('.opt')).forEach(x=>x.dataset.locked='1');
+      if (oi === item.correct){ b.classList.add('correct'); fb.textContent='✓ '+item.fb; }
+      else { b.classList.add('wrong'); block.querySelectorAll('.opt')[item.correct].classList.add('correct'); fb.textContent='✗ '+item.fb; }
+      fb.classList.add('show'); done++; tick();
+    };
+    block.appendChild(b);
+  });
+  block.appendChild(fb); quiz.appendChild(block);
+});
+const prog = document.createElement('p'); prog.className='progress'; quiz.appendChild(prog);
+function tick(){ prog.textContent = done<QUESTIONS.length ? (done+' / '+QUESTIONS.length+' respondidas') : 'Pronto. Na rua: frase normal + tom pra cima. Quer clareza: est-ce que. A palavra de pergunta adora o fim.'; }
+tick();
+</script>
+</body>
+</html>
