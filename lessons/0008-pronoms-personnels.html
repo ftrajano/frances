@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lição 0008 — o sistema dos pronomes pessoais</title>
+<style>
+  :root{
+    --ink:#2b2724; --paper:#fbf7ef; --accent:#9a3b2e; --accent2:#2e5d63;
+    --rule:#d9cfc0; --soft:#6f675e; --good:#3f7d4e; --bad:#9a3b2e; --gold:#a8762e;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--paper); color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    line-height:1.62; margin:0; padding:3rem 1.2rem 5rem}
+  .wrap{max-width:42rem; margin:0 auto}
+  .kicker{font-size:.72rem; text-transform:uppercase; letter-spacing:.14em; color:var(--accent); margin:0 0 .4rem}
+  h1{font-size:1.95rem; font-weight:600; letter-spacing:-.015em; line-height:1.12; margin:0 0 .5rem}
+  .why{color:var(--soft); font-style:italic; margin:0 0 1.6rem; font-size:1.02rem}
+  h2{font-size:1.3rem; font-weight:600; margin:2.8rem 0 .4rem; letter-spacing:-.01em}
+  h2 .n{color:var(--accent); font-size:.85rem; font-weight:700; display:block; letter-spacing:.08em; text-transform:uppercase; margin-bottom:.15rem}
+  h3{font-size:1.05rem; margin:1.6rem 0 .3rem}
+  p{margin:.7rem 0}
+  .fr{font-weight:600}
+  .term{font-weight:600; color:var(--accent2)}
+  .ipa{color:var(--accent2); font-style:italic; font-family:"Gentium Plus","Charis SIL","Iowan Old Style",serif}
+  blockquote{margin:1.2rem 0; padding:.2rem 0 .2rem 1.1rem; border-left:3px solid var(--accent2); font-style:italic; color:#4a443d}
+  a{color:var(--accent)}
+  sup a{text-decoration:none}
+  table{width:100%; border-collapse:collapse; margin:.7rem 0 1rem; font-size:.94rem}
+  th,td{text-align:left; padding:.45rem .55rem; border-bottom:1px solid var(--rule); vertical-align:top}
+  th{font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; color:var(--soft); font-weight:600}
+  td.lab{font-size:.78rem; color:var(--soft); white-space:nowrap}
+  .grid td:nth-child(4){background:#eef3f0}
+  .grid td:nth-child(5){background:#f4ece2}
+  .tag{display:inline-block; font-size:.66rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em;
+    padding:.05rem .4rem; border-radius:3px; vertical-align:middle}
+  .tag.cod{background:#e3efe6; color:var(--good)}
+  .tag.coi{background:#f1e3d4; color:var(--gold)}
+  .pull{background:#fff; border:1px solid var(--rule); border-left:4px solid var(--accent); padding:1rem 1.2rem; border-radius:3px; margin:1.5rem 0}
+  .pull.br{border-left-color:var(--good)}
+  .pull.gold{border-left-color:var(--gold)}
+  .pull.warn{border-left-color:var(--bad)}
+  .pull h4{margin:0 0 .3rem; font-size:.95rem; text-transform:uppercase; letter-spacing:.05em; color:var(--accent)}
+  .pull.br h4{color:var(--good)} .pull.gold h4{color:var(--gold)} .pull.warn h4{color:var(--bad)}
+  .order{display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; justify-content:center;
+    background:#fff; border:1px solid var(--rule); border-radius:6px; padding:1.1rem .8rem; margin:1.2rem 0; font-size:.96rem}
+  .order .slot{background:var(--paper); border:1px solid var(--rule); border-radius:5px; padding:.4rem .6rem; text-align:center; font-weight:600}
+  .order .slot small{display:block; font-size:.62rem; font-weight:400; color:var(--soft); text-transform:uppercase; letter-spacing:.05em; margin-top:.15rem}
+  .order .arr{color:var(--accent); font-weight:700}
+  .ex{background:#fff; border:1px solid var(--rule); border-radius:5px; padding:.3rem 1.1rem; margin:1.1rem 0}
+  .ex .row{display:flex; gap:1rem; padding:.55rem 0; border-bottom:1px solid var(--rule); align-items:baseline; flex-wrap:wrap}
+  .ex .row:last-child{border-bottom:none}
+  .ex .f{flex:1; min-width:13rem}
+  .ex .g{color:var(--soft); font-size:.88rem}
+  .map{font-family:ui-monospace,Menlo,monospace; font-size:.82rem; color:var(--accent2); background:#eef3f0; border-radius:3px; padding:.05rem .4rem}
+  .quiz{background:#fff; border:1px solid var(--rule); border-radius:5px; padding:1.1rem 1.2rem; margin:1.3rem 0}
+  .quiz .q{font-weight:600; margin:0 0 .8rem}
+  .opt{display:block; width:100%; text-align:left; font:inherit; cursor:pointer; background:var(--paper);
+       border:1px solid var(--rule); border-radius:4px; padding:.55rem .8rem; margin:.4rem 0; transition:.15s}
+  .opt:hover{border-color:var(--accent2)}
+  .opt.correct{background:#eaf3ec; border-color:var(--good); color:var(--good); font-weight:600}
+  .opt.wrong{background:#f6ebe9; border-color:var(--bad); color:var(--bad)}
+  .fb{font-size:.92rem; margin:.6rem 0 0; min-height:1.1rem; color:var(--soft)}
+  .fb.show{color:var(--ink)}
+  .progress{font-size:.78rem; color:var(--soft); text-transform:uppercase; letter-spacing:.08em; margin-top:.4rem}
+  .src{background:#f3ede2; border-radius:5px; padding:1rem 1.2rem; margin:2.2rem 0; font-size:.95rem}
+  .src b{color:var(--accent)}
+  footer{margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); font-size:.88rem; color:var(--soft)}
+  .refs{font-size:.8rem; color:var(--soft); margin-top:2rem}
+  .refs li{margin:.25rem 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Lição 0008 · Gramática-arquitetura · teoria</p>
+  <h1>O sistema dos pronomes pessoais</h1>
+  <p class="why">Você já viu <span class="fr">en</span>, <span class="fr">y</span>, <span class="fr">le/la/les</span> em pedaços — em situação, sob medida. Agora a gente abre o capô e olha o <strong>sistema inteiro</strong>: o que esses pronomes <em>são</em> gramaticalmente, por que eles grudam na frente do verbo, em que ordem se empilham, e qual deles a régência do verbo obriga. Quando o sistema fica claro, o erro de colocação (<span class="fr">«&nbsp;j'ai besoin de&nbsp;»</span> em vez de <span class="fr">«&nbsp;j'en ai besoin&nbsp;»</span>) não tem mais onde se esconder.</p>
+
+  <p style="font-size:.9rem;color:var(--soft);background:#f3ede2;border-radius:4px;padding:.7rem .9rem;margin:0 0 2rem">📣 <strong>Pronúncia:</strong> frases-alvo com <span class="ipa">/IPA/</span>. Decoder na <a href="../reference/pronunciation-ipa.html">chave de pronúncia</a>. Régence verbo-a-verbo: <a href="../reference/verb-prepositions.html">cartão de preposições</a>.</p>
+
+  <h2><span class="n">§1 · a divisão fundadora</span>Dois tipos de pronome: <span class="fr">clítico</span> e <span class="fr">tônico</span></h2>
+  <p>Toda a arquitetura começa numa divisão que o português também tem — então você já carrega a intuição. Os pronomes pessoais do francês se partem em duas naturezas:</p>
+  <table>
+    <tr><th>Natureza</th><th>O que é</th><th>Onde vive</th><th>Exemplo FR</th></tr>
+    <tr><td class="term">Clítico (átono)</td><td>Não tem acento próprio; é fraco; <strong>não consegue ficar sozinho</strong>. Precisa se grudar a um verbo.</td><td>Colado ao verbo, quase sempre <em>antes</em> dele.</td><td class="fr">Je <u>le</u> vois.</td></tr>
+    <tr><td class="term">Tônico (disjunto)</td><td>Tem acento próprio; é forte; <strong>vive sozinho</strong>, isolado, depois de preposição, em ênfase.</td><td>Solto: depois de preposição, sozinho, após <span class="fr">c'est</span>.</td><td class="fr">Avec <u>moi</u>. C'est <u>lui</u>.</td></tr>
+  </table>
+  <div class="pull br">
+    <h4>🇧🇷 Você já faz isso em português</h4>
+    O PT tem exatamente a mesma fratura. <em>Clíticos</em>: <strong>me, te, o, a, lhe, se</strong> — fracos, grudam no verbo (<em>eu <u>o</u> vejo</em>). <em>Tônicos</em>: <strong>eu, mim, ti, ele, comigo</strong> — fortes, vivem sós (<em>com<u>migo</u></em>, <em>para <u>mim</u></em>). Ninguém diz «com me» — diz «comigo». O francês obedece à mesma lógica: depois de preposição, nada de clítico — entra o tônico. <strong>Guarde esta divisão: ela explica 90% das escolhas.</strong>
+  </div>
+
+  <h2><span class="n">§2 · o mapa</span>A grade completa dos clíticos</h2>
+  <p>Os clíticos se organizam por <strong>função sintática</strong> — o papel que o pronome cumpre na frase. As duas colunas que mais te derrubam estão destacadas: <span class="tag cod">COD</span> objeto direto e <span class="tag coi">COI</span> objeto indireto.</p>
+  <table class="grid">
+    <tr><th>Pessoa</th><th>Sujeito</th><th>Reflexivo</th><th>COD <span style="text-transform:none">(obj. direto)</span></th><th>COI <span style="text-transform:none">(à + pessoa)</span></th></tr>
+    <tr><td class="lab">eu</td><td class="fr">je</td><td class="fr">me</td><td class="fr">me</td><td class="fr">me</td></tr>
+    <tr><td class="lab">tu/você</td><td class="fr">tu</td><td class="fr">te</td><td class="fr">te</td><td class="fr">te</td></tr>
+    <tr><td class="lab">ele/ela</td><td class="fr">il / elle / on</td><td class="fr">se</td><td class="fr">le / la</td><td class="fr">lui</td></tr>
+    <tr><td class="lab">nós</td><td class="fr">nous</td><td class="fr">nous</td><td class="fr">nous</td><td class="fr">nous</td></tr>
+    <tr><td class="lab">vós/vocês</td><td class="fr">vous</td><td class="fr">vous</td><td class="fr">vous</td><td class="fr">vous</td></tr>
+    <tr><td class="lab">eles/elas</td><td class="fr">ils / elles</td><td class="fr">se</td><td class="fr">les</td><td class="fr">leur</td></tr>
+  </table>
+  <p>E os dois pronomes <span class="term">adverbiais</span>, que substituem grupos preposicionados inteiros — você já os conhece, agora veja onde encaixam no sistema:</p>
+  <table>
+    <tr><th>Pronome</th><th>Substitui</th><th>Exemplo</th></tr>
+    <tr><td class="fr">y <span class="ipa">/i/</span></td><td><span class="map">à + coisa/lugar</span></td><td class="fr">Je pense à mon voyage → j'<u>y</u> pense.</td></tr>
+    <tr><td class="fr">en <span class="ipa">/ɑ̃/</span></td><td><span class="map">de + coisa</span> · <span class="map">quantidade</span></td><td class="fr">J'ai besoin de repos → j'<u>en</u> ai besoin.</td></tr>
+  </table>
+  <p>Repare na simetria que organiza tudo: <strong>à</strong> tem dois destinos — se o complemento é <em>pessoa</em>, vira <span class="fr">lui/leur</span> (COI); se é <em>coisa/lugar</em>, vira <span class="fr">y</span>. E <strong>de + coisa</strong> vira <span class="fr">en</span>. A preposição do verbo é que manda.</p>
+
+  <h2><span class="n">§3 · a régência decide</span>COD ou COI? Olhe a preposição</h2>
+  <p>Aqui mora a sua dúvida recorrente. A escolha do pronome <strong>não</strong> depende do português — depende de como o <em>verbo francês</em> liga ao seu complemento. Três casos:</p>
+  <h3>Verbo sem preposição → objeto direto → <span class="fr">le / la / les</span></h3>
+  <p>Se o verbo gruda direto no complemento (sem <span class="fr">à</span>, sem <span class="fr">de</span>), o complemento é <span class="tag cod">COD</span> e o pronome é <span class="fr">le / la / les</span>.</p>
+  <div class="ex">
+    <div class="row"><span class="f fr">voir le musée → je <u>le</u> vois</span><span class="g">ver → "vejo-o" <span class="map">∅ → le</span></span></div>
+    <div class="row"><span class="f fr">attendre le bus → je l'attends</span><span class="g">esperar (FR é direto, sem "por")</span></div>
+  </div>
+  <h3>Verbo + <span class="fr">à</span> + pessoa → objeto indireto → <span class="fr">lui / leur</span></h3>
+  <p>Se o verbo pede <span class="fr">à</span> e o alvo é <em>gente</em>, é <span class="tag coi">COI</span>: <span class="fr">lui</span> (uma pessoa) ou <span class="fr">leur</span> (várias).</p>
+  <div class="ex">
+    <div class="row"><span class="f fr">parler à Marie → je <u>lui</u> parle</span><span class="g">falar a alguém <span class="map">à+pessoa → lui</span></span></div>
+    <div class="row"><span class="f fr">téléphoner à mes parents → je <u>leur</u> téléphone</span><span class="g">telefonar a alguém <span class="map">à+pessoas → leur</span></span></div>
+  </div>
+  <h3>Verbo + <span class="fr">à</span> / <span class="fr">de</span> + coisa → <span class="fr">y</span> / <span class="fr">en</span></h3>
+  <div class="ex">
+    <div class="row"><span class="f fr">penser à son trajet → j'<u>y</u> pense</span><span class="g"><span class="map">à+coisa → y</span></span></div>
+    <div class="row"><span class="f fr">rêver de vacances → j'<u>en</u> rêve</span><span class="g"><span class="map">de+coisa → en</span> · rêver pede DE, não à</span></div>
+    <div class="row"><span class="f fr">avoir besoin de repos → j'<u>en</u> ai besoin</span><span class="g"><span class="map">de+coisa → en</span></span></div>
+  </div>
+  <div class="pull warn">
+    <h4>⚠ A armadilha do português</h4>
+    O PT te empurra para a preposição errada. «Sonhar <em>com</em>» faz você querer <span class="fr">y</span> (à) — mas <span class="fr">rêver</span> rege <span class="fr">de</span>, então é <span class="fr">en</span>: <span class="fr">j'<u>en</u> rêve</span>, nunca <span class="fr">j'y rêve</span>. «Preciso <em>de</em>» é <span class="fr">avoir besoin <u>de</u></span> → <span class="fr">en</span>. <strong>Regra de ouro: não traduza a preposição do português — descubra qual preposição o verbo francês exige, e o pronome cai sozinho.</strong> (É pra isso que serve o <a href="../reference/verb-prepositions.html">cartão de régence</a>.)
+  </div>
+
+  <h2><span class="n">§4 · a lei da posição</span>Próclise: o clítico vai <em>antes</em> do verbo</h2>
+  <p>Esta é a lei que você vinha quebrando. O clítico francês é <span class="term">proclítico</span>: ele se planta <strong>imediatamente antes do verbo conjugado</strong>. Ele <em>não pode</em> sobrar no fim da frase, nem ficar pendurado depois de uma preposição solta.</p>
+  <div class="ex">
+    <div class="row"><span class="f fr">j'<u>en</u> ai besoin <span class="ipa">/ʒɑ̃.n‿e bə.zwɛ̃/</span></span><span class="g">✓ en ANTES do verbo (ai)</span></div>
+    <div class="row"><span class="f" style="color:var(--bad)">✗ j'ai besoin de… / ✗ j'ai en besoin</span><span class="g">o clítico não fica solto no fim nem solto no meio</span></div>
+  </div>
+  <p>Nos tempos compostos, o clítico gruda <strong>antes do auxiliar</strong>, não do particípio:</p>
+  <div class="ex">
+    <div class="row"><span class="f fr">Je <u>l'</u>ai vu. <span class="ipa">/ʒə l‿e vy/</span></span><span class="g">"eu o vi" — le antes de AI (auxiliar)</span></div>
+    <div class="row"><span class="f fr">Je <u>lui</u> ai parlé.</span><span class="g">lui antes do auxiliar</span></div>
+  </div>
+  <div class="pull gold">
+    <h4>A única exceção: o imperativo afirmativo</h4>
+    Quando você <em>manda</em> alguém fazer algo (imperativo afirmativo), o clítico pula para <strong>depois</strong> do verbo, ligado por hífen — é a <span class="term">ênclise</span>. E aí <span class="fr">me</span>/<span class="fr">te</span> viram tônicos <span class="fr">moi</span>/<span class="fr">toi</span>: <span class="fr">Donne-le-<u>moi</u> !</span> <span class="ipa">/dɔn.lə.mwa/</span> ("dá-mo!"). Mas atenção: no imperativo <em>negativo</em>, volta tudo pra próclise normal — <span class="fr">Ne me le donne pas.</span> A ênclise é só o caso afirmativo da ordem.
+  </div>
+
+  <h2><span class="n">§5 · empilhando</span>A ordem dos clíticos múltiplos</h2>
+  <p>Quando dois (ou três) clíticos aparecem antes do mesmo verbo, eles entram numa <strong>ordem fixa</strong>, não na ordem que você quiser. É um trilho — cada tipo tem seu vagão:</p>
+  <div class="order">
+    <span class="slot">me te se<br>nous vous<small>reflex./COI 1ª-2ª</small></span>
+    <span class="arr">→</span>
+    <span class="slot">le la les<small>COD</small></span>
+    <span class="arr">→</span>
+    <span class="slot">lui leur<small>COI 3ª</small></span>
+    <span class="arr">→</span>
+    <span class="slot">y</span>
+    <span class="arr">→</span>
+    <span class="slot">en</span>
+  </div>
+  <div class="ex">
+    <div class="row"><span class="f fr">Il <u>me le</u> donne.</span><span class="g">ele mo dá (me=COI 'a mim', le=COD) — me antes de le</span></div>
+    <div class="row"><span class="f fr">Je <u>le lui</u> donne.</span><span class="g">dou-o a ele (le=COD antes, lui=COI 3ª depois)</span></div>
+    <div class="row"><span class="f fr">Il y <u>en</u> a. <span class="ipa">/i.l‿j‿ɑ̃.n‿a/</span></span><span class="g">"há (disso)" — y antes de en, sempre</span></div>
+  </div>
+  <p>Note a inversão curiosa: na 1ª/2ª pessoa o COI vem <em>antes</em> do COD (<span class="fr">me le</span>), mas na 3ª pessoa o COD vem antes do COI (<span class="fr">le lui</span>). Não é capricho seu lembrar — é só ler o trilho da esquerda pra direita. <span class="fr">y</span> e <span class="fr">en</span> são sempre os últimos, e nessa ordem (<span class="fr">y en</span>).</p>
+
+  <h2><span class="n">§6 · os tônicos</span>Quando o pronome fica forte e sozinho</h2>
+  <p>Fora do verbo, o clítico não serve — entra o <span class="term">pronome tônico</span>: <span class="fr">moi, toi, lui, elle, nous, vous, eux, elles</span>. Use-o em quatro situações:</p>
+  <table>
+    <tr><th>Situação</th><th>Exemplo</th><th>IPA</th></tr>
+    <tr><td>depois de preposição</td><td class="fr">avec <u>moi</u>, chez <u>eux</u>, pour <u>toi</u></td><td class="ipa">/a.vɛk mwa/</td></tr>
+    <tr><td>ênfase (destacar o sujeito)</td><td class="fr"><u>Moi</u>, je pense que…</td><td class="ipa">/mwa ʒə pɑ̃s/</td></tr>
+    <tr><td>depois de <span class="fr">c'est</span></td><td class="fr">C'est <u>lui</u>. C'est <u>moi</u>.</td><td class="ipa">/sɛ lɥi/</td></tr>
+    <tr><td>em comparação / sozinho</td><td class="fr">plus grand que <u>toi</u> — « Qui ? <u>Moi</u> ! »</td><td class="ipa">/kə twa/</td></tr>
+  </table>
+  <div class="pull warn">
+    <h4>⚠ A sutileza fina: à + pessoa nem sempre vira <span class="fr">lui</span></h4>
+    Um punhado de verbos de "movimento da mente" — <span class="fr">penser à</span>, <span class="fr">tenir à</span>, <span class="fr">songer à</span>, <span class="fr">faire attention à</span> — quando o complemento é <strong>pessoa</strong>, NÃO usam o clítico <span class="fr">lui</span> nem o <span class="fr">y</span>: usam <span class="fr">à</span> + <strong>tônico</strong>. «Penso nele» = <span class="fr">je pense à <u>lui</u></span> <span class="ipa">/ʒə pɑ̃s a lɥi/</span>, não <span class="fr">je lui pense</span> nem <span class="fr">j'y pense</span>. Mas com <em>coisa</em>, esses mesmos verbos voltam ao <span class="fr">y</span>: «penso nisso (no trajeto)» = <span class="fr">j'y pense</span>. É o tipo de detalhe que separa quem decorou regra de quem entendeu o sistema.
+  </div>
+
+  <h2><span class="n">§7 · nota de profundidade</span>O particípio concorda com o COD anteposto</h2>
+  <p>Uma consequência elegante de tudo isso, que o francês escrito cobra. Nos tempos compostos com <span class="fr">avoir</span>, o particípio normalmente fica invariável — <em>mas</em> se houver um <span class="tag cod">COD</span> <strong>antes</strong> do verbo (porque virou pronome, ou numa relativa com <span class="fr">que</span>), o particípio <strong>concorda</strong> em gênero e número com ele.</p>
+  <div class="ex">
+    <div class="row"><span class="f fr">J'ai vu <u>les fleurs</u>. → Je <u>les</u> ai <u>vues</u>.</span><span class="g">vues concorda com les (fem. pl.), pois o COD veio antes</span></div>
+    <div class="row"><span class="f fr">la lettre que j'ai <u>écrite</u></span><span class="g">écrite concorda com 'lettre' (fem.), antecipada pelo 'que'</span></div>
+    <div class="row"><span class="f">J'<u>en</u> ai mangé. <span style="color:var(--soft);font-size:.85rem">(invariável)</span></span><span class="g">com EN não há concordância — exceção dentro da exceção</span></div>
+  </div>
+  <p>Você não precisa produzir isto na fala (muitas dessas concordâncias nem se ouvem — <span class="fr">vu</span> e <span class="fr">vue</span> soam igual). Mas entender <em>por que</em> a letra final muda fecha o raciocínio: é o mesmo princípio de antecipação do objeto que rege toda a colocação dos clíticos.</p>
+
+  <h2>Teste de raciocínio</h2>
+  <p>Não é decoreba — em cada questão, <em>identifique a estrutura</em> (qual função, qual preposição o verbo rege, onde o clítico se planta) e escolha a forma correta.</p>
+  <div class="quiz" id="quiz"></div>
+
+  <div class="src">
+    <b>Fontes pra aprofundar:</b>
+    <a href="https://www.lawlessfrench.com/grammar/object-pronouns/" target="_blank">Lawless French — Object pronouns</a> (a grade COD/COI, a ordem dos múltiplos);
+    <a href="https://www.lawlessfrench.com/grammar/stressed-pronouns/" target="_blank">Stressed (tonic) pronouns</a>;
+    <a href="https://www.lawlessfrench.com/grammar/past-participle-agreement/" target="_blank">Past participle agreement</a>.<br>
+    <span style="font-size:.85rem;color:var(--soft)">Para ver a teoria virar gramática descritiva séria: <em>Le Bon Usage</em> (Grevisse) é a bíblia — verbete sobre <em>pronoms personnels conjoints</em>. Para a fala viva, ouça quantas vezes <span class="fr">«&nbsp;j'en&nbsp;»</span> e <span class="fr">«&nbsp;il y en a&nbsp;»</span> aparecem num diálogo qualquer.</span>
+  </div>
+
+  <ol class="refs" id="r-list">
+    <li>Distinção clítico (<em>pronom conjoint</em>, átono, proclítico) × tônico (<em>pronom disjoint</em>): categoria-base da gramática francesa, paralela ao português (me/o/lhe × eu/mim/comigo).</li>
+    <li>Seleção do pronome objeto pela régência do verbo: verbo transitivo direto → le/la/les (COD); verbo + à + pessoa → lui/leur (COI); à + coisa → y; de + coisa → en. Verbos psicológicos com à + pessoa (penser à, tenir à) → à + pronome tônico, não lui/y.</li>
+    <li>Próclise dos clíticos (antes do verbo conjugado / do auxiliar nos tempos compostos); ênclise apenas no imperativo afirmativo (hífen, me/te → moi/toi). Ordem fixa dos clíticos múltiplos: me·te·se·nous·vous → le·la·les → lui·leur → y → en.</li>
+    <li>Concordância do particípio passado com COD anteposto nos tempos com <span class="fr">avoir</span>; ausência de concordância com <span class="fr">en</span>.</li>
+  </ol>
+
+  <footer>
+    <strong>Teoria primeiro, sempre.</strong> Próximos blocos teóricos candidatos: o <em>sistema verbal</em> inteiro (modos e tempos como arquitetura), o <em>sistema de determinantes</em> (artigos definidos/indefinidos/partitivos e a teoria do gênero), ou o <em>subjuntivo</em> (a gramática da subjetividade). Diga por onde.<br><br>
+    Ancorada na sua <a href="../MISSION.md">missão</a> · cartões: <a href="../reference/verb-prepositions.html">régence</a> · <a href="../reference/object-pronouns.html">pronomes objeto</a> · <a href="../reference/pronunciation-ipa.html">IPA</a>.
+  </footer>
+</div>
+
+<script>
+const QUESTIONS = [
+  {
+    q: "« J'ai besoin de calme. » Reescreva com pronome. Qual é a forma correta — e por quê?",
+    opts: ["J'ai besoin en.", "J'en ai besoin.", "Je le besoin ai.", "J'y ai besoin."],
+    correct: 1,
+    fb: "avoir besoin DE → 'de+coisa' = en; e o clítico é proclítico, vai ANTES do verbo (ai): « j'en ai besoin ». Não pode sobrar no fim ('besoin en') nem usar y (eso é à, não de)."
+  },
+  {
+    q: "« Je parle à mes collègues. » O complemento é à + pessoas. Qual pronome e qual função?",
+    opts: ["Je les parle. (COD)", "Je leur parle. (COI)", "J'y parle.", "Je parle à eux."],
+    correct: 1,
+    fb: "parler à + PESSOAS → objeto indireto (COI) na 3ª pessoa plural = leur: « je leur parle ». 'les' seria COD (sem preposição); 'y' seria à+coisa; 'à eux' (tônico) só apareceria com verbos tipo penser à."
+  },
+  {
+    q: "« Penso no meu pai. » (penser à + pessoa). Qual a forma correta?",
+    opts: ["Je lui pense.", "J'y pense.", "Je pense à lui.", "Je le pense."],
+    correct: 2,
+    fb: "Pegadinha do sistema: penser à é um dos verbos 'psicológicos' que, com PESSOA, usam à + TÔNICO — « je pense à lui ». Nada de lui/y aqui. (Com coisa, aí sim seria j'y pense.)"
+  },
+  {
+    q: "« Ele me dá o livro » → reescreva com os DOIS pronomes (me = a mim/COI, le = o livro/COD). Ordem correta?",
+    opts: ["Il le me donne.", "Il me le donne.", "Il donne-le-moi.", "Il lui le donne."],
+    correct: 1,
+    fb: "Pelo trilho: na 1ª/2ª pessoa o COI (me) vem ANTES do COD (le) → « il me le donne ». 'le me' inverte o trilho; 'donne-le-moi' é imperativo (ordem), não afirmação."
+  },
+  {
+    q: "« J'ai vu les tours Eiffel… » digo « eu as vi ». Como fica, com a concordância do particípio?",
+    opts: ["Je les ai vu.", "Je les ai vues.", "Je l'ai vues.", "J'en ai vu."],
+    correct: 1,
+    fb: "O COD (les = les tours, fem. pl.) veio ANTES do verbo → o particípio concorda: « je les ai vues » (-es de fem. plural). Com avoir só concorda quando o COD é anteposto — exatamente este caso."
+  }
+];
+const quiz = document.getElementById('quiz');
+let done = 0;
+QUESTIONS.forEach((item, qi) => {
+  const block = document.createElement('div');
+  const qp = document.createElement('p'); qp.className='q'; qp.textContent=(qi+1)+'. '+item.q; block.appendChild(qp);
+  const fb = document.createElement('p'); fb.className='fb';
+  item.opts.forEach((opt, oi) => {
+    const b = document.createElement('button'); b.className='opt'; b.textContent=opt;
+    b.onclick = () => {
+      if (b.dataset.locked) return;
+      Array.from(block.querySelectorAll('.opt')).forEach(x=>x.dataset.locked='1');
+      if (oi === item.correct){ b.classList.add('correct'); fb.textContent='✓ '+item.fb; }
+      else { b.classList.add('wrong'); block.querySelectorAll('.opt')[item.correct].classList.add('correct'); fb.textContent='✗ '+item.fb; }
+      fb.classList.add('show'); done++; tick();
+    };
+    block.appendChild(b);
+  });
+  block.appendChild(fb); quiz.appendChild(block);
+});
+const prog = document.createElement('p'); prog.className='progress'; quiz.appendChild(prog);
+function tick(){ prog.textContent = done<QUESTIONS.length ? (done+' / '+QUESTIONS.length+' respondidas') : 'Pronto. Lembre o eixo: a régência escolhe o pronome, a próclise escolhe a posição, o trilho escolhe a ordem.'; }
+tick();
+</script>
+</body>
+</html>
