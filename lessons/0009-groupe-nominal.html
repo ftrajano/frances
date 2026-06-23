@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lição 0009 — o grupo nominal: gênero, número e artigos</title>
+<style>
+  :root{
+    --ink:#2b2724; --paper:#fbf7ef; --accent:#9a3b2e; --accent2:#2e5d63;
+    --rule:#d9cfc0; --soft:#6f675e; --good:#3f7d4e; --bad:#9a3b2e; --gold:#a8762e;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--paper); color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    line-height:1.62; margin:0; padding:3rem 1.2rem 5rem}
+  .wrap{max-width:42rem; margin:0 auto}
+  .kicker{font-size:.72rem; text-transform:uppercase; letter-spacing:.14em; color:var(--accent); margin:0 0 .4rem}
+  h1{font-size:1.95rem; font-weight:600; letter-spacing:-.015em; line-height:1.12; margin:0 0 .5rem}
+  .why{color:var(--soft); font-style:italic; margin:0 0 1.6rem; font-size:1.02rem}
+  h2{font-size:1.3rem; font-weight:600; margin:2.8rem 0 .4rem; letter-spacing:-.01em}
+  h2 .n{color:var(--accent); font-size:.85rem; font-weight:700; display:block; letter-spacing:.08em; text-transform:uppercase; margin-bottom:.15rem}
+  h3{font-size:1.05rem; margin:1.6rem 0 .3rem}
+  p{margin:.7rem 0}
+  .fr{font-weight:600}
+  .term{font-weight:600; color:var(--accent2)}
+  .ipa{color:var(--accent2); font-style:italic; font-family:"Gentium Plus","Charis SIL","Iowan Old Style",serif}
+  blockquote{margin:1.2rem 0; padding:.2rem 0 .2rem 1.1rem; border-left:3px solid var(--accent2); font-style:italic; color:#4a443d}
+  a{color:var(--accent)}
+  sup a{text-decoration:none}
+  table{width:100%; border-collapse:collapse; margin:.7rem 0 1rem; font-size:.94rem}
+  th,td{text-align:left; padding:.45rem .55rem; border-bottom:1px solid var(--rule); vertical-align:top}
+  th{font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; color:var(--soft); font-weight:600}
+  td.lab{font-size:.78rem; color:var(--soft); white-space:nowrap}
+  .masc{color:var(--accent2); font-weight:600}
+  .fem{color:var(--accent); font-weight:600}
+  .tag{display:inline-block; font-size:.66rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em;
+    padding:.05rem .4rem; border-radius:3px; vertical-align:middle}
+  .tag.m{background:#e6eef0; color:var(--accent2)}
+  .tag.f{background:#f3e3df; color:var(--accent)}
+  .pull{background:#fff; border:1px solid var(--rule); border-left:4px solid var(--accent); padding:1rem 1.2rem; border-radius:3px; margin:1.5rem 0}
+  .pull.br{border-left-color:var(--good)}
+  .pull.gold{border-left-color:var(--gold)}
+  .pull.warn{border-left-color:var(--bad)}
+  .pull h4{margin:0 0 .3rem; font-size:.95rem; text-transform:uppercase; letter-spacing:.05em; color:var(--accent)}
+  .pull.br h4{color:var(--good)} .pull.gold h4{color:var(--gold)} .pull.warn h4{color:var(--bad)}
+  .ex{background:#fff; border:1px solid var(--rule); border-radius:5px; padding:.3rem 1.1rem; margin:1.1rem 0}
+  .ex .row{display:flex; gap:1rem; padding:.55rem 0; border-bottom:1px solid var(--rule); align-items:baseline; flex-wrap:wrap}
+  .ex .row:last-child{border-bottom:none}
+  .ex .f{flex:1; min-width:13rem}
+  .ex .g{color:var(--soft); font-size:.88rem}
+  .map{font-family:ui-monospace,Menlo,monospace; font-size:.82rem; color:var(--accent2); background:#eef3f0; border-radius:3px; padding:.05rem .4rem}
+  .quiz{background:#fff; border:1px solid var(--rule); border-radius:5px; padding:1.1rem 1.2rem; margin:1.3rem 0}
+  .quiz .q{font-weight:600; margin:0 0 .8rem}
+  .opt{display:block; width:100%; text-align:left; font:inherit; cursor:pointer; background:var(--paper);
+       border:1px solid var(--rule); border-radius:4px; padding:.55rem .8rem; margin:.4rem 0; transition:.15s}
+  .opt:hover{border-color:var(--accent2)}
+  .opt.correct{background:#eaf3ec; border-color:var(--good); color:var(--good); font-weight:600}
+  .opt.wrong{background:#f6ebe9; border-color:var(--bad); color:var(--bad)}
+  .fb{font-size:.92rem; margin:.6rem 0 0; min-height:1.1rem; color:var(--soft)}
+  .fb.show{color:var(--ink)}
+  .progress{font-size:.78rem; color:var(--soft); text-transform:uppercase; letter-spacing:.08em; margin-top:.4rem}
+  .src{background:#f3ede2; border-radius:5px; padding:1rem 1.2rem; margin:2.2rem 0; font-size:.95rem}
+  .src b{color:var(--accent)}
+  footer{margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); font-size:.88rem; color:var(--soft)}
+  .refs{font-size:.8rem; color:var(--soft); margin-top:2rem}
+  .refs li{margin:.25rem 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Lição 0009 · Gramática-arquitetura · teoria</p>
+  <h1>O grupo nominal — gênero, número e o sistema de artigos</h1>
+  <p class="why">Esta é a fundação que a gente pulou. Toda frase francesa se organiza em torno do <strong>substantivo</strong>, e o substantivo carrega duas marcas — <em>gênero</em> e <em>número</em> — que se propagam para tudo que orbita ele: o artigo, o adjetivo, o particípio, o pronome (<span class="fr">le</span> ou <span class="fr">la</span>). Decidir <span class="fr">le</span> ou <span class="fr">la</span> não é cosmético: é a chave-mestra de que dependem a concordância e metade dos pronomes da lição passada. Vamos olhar o sistema inteiro do <span class="fr">groupe nominal</span>.</p>
+
+  <p style="font-size:.9rem;color:var(--soft);background:#f3ede2;border-radius:4px;padding:.7rem .9rem;margin:0 0 2rem">📣 <strong>Pronúncia:</strong> frases-alvo com <span class="ipa">/IPA/</span>. Decoder na <a href="../reference/pronunciation-ipa.html">chave de pronúncia</a>.</p>
+
+  <h2><span class="n">§1 · a chave-mestra</span>Gênero é gramatical, não natural</h2>
+  <p>O gênero do substantivo francês é uma propriedade <strong>lexical e arbitrária</strong> — faz parte da palavra, como a grafia. Não há lógica de "coisa masculina/feminina": <span class="fr">le livre</span> <span class="tag m">m</span> e <span class="fr">la table</span> <span class="tag f">f</span> não têm nada de intrinsecamente macho ou fêmea. Por isso a regra de ouro do aprendiz:</p>
+  <div class="pull gold">
+    <h4>Aprenda o substantivo já colado ao artigo</h4>
+    Nunca memorize <span class="fr">«&nbsp;table&nbsp;»</span>. Memorize <span class="fr">«&nbsp;<u>la</u> table&nbsp;»</span>. O artigo é o portador da informação de gênero — ele guarda o que a palavra sozinha não revela. Aprender a palavra nua é aprender metade dela.
+  </div>
+  <p>Você tem uma vantagem e uma armadilha, as duas vindas do português — que <em>também</em> tem gênero. Muitas vezes os dois idiomas concordam (<span class="fr">la table</span> / <em>a mesa</em>, <span class="fr">le livre</span> / <em>o livro</em>). Mas o gênero é arbitrário em cada língua <strong>independentemente</strong>, então há traições:</p>
+  <table>
+    <tr><th>Francês</th><th>Gênero FR</th><th>Português</th><th>Gênero PT</th></tr>
+    <tr><td class="fr">la mer <span class="ipa">/la mɛʁ/</span></td><td class="fem">feminino</td><td>o mar</td><td>masculino ✗</td></tr>
+    <tr><td class="fr">le voyage <span class="ipa">/lə vwa.jaʒ/</span></td><td class="masc">masculino</td><td>a viagem</td><td>feminino ✗</td></tr>
+    <tr><td class="fr">l'arbre <span class="ipa">/laʁbʁ/</span></td><td class="masc">masculino</td><td>a árvore</td><td>feminino ✗</td></tr>
+    <tr><td class="fr">le nuage <span class="ipa">/lə nɥaʒ/</span></td><td class="masc">masculino</td><td>a nuvem</td><td>feminino ✗</td></tr>
+    <tr><td class="fr">la dent <span class="ipa">/la dɑ̃/</span></td><td class="fem">feminino</td><td>o dente</td><td>masculino ✗</td></tr>
+  </table>
+  <p>Não dá pra "deduzir" pelo português. Mas dá pra apostar com terminações, que dão a <em>tendência</em> (não a lei):</p>
+  <table>
+    <tr><th>Tende a feminino</th><th>Tende a masculino</th></tr>
+    <tr><td><span class="fr">-tion, -sion</span> (la nation) · <span class="fr">-té</span> (la liberté) · <span class="fr">-ette</span> (la cigarette) · <span class="fr">-ance/-ence</span> (la patience) · <span class="fr">-ée</span> (la journée)</td>
+        <td><span class="fr">-age</span> (le fromage) · <span class="fr">-ment</span> (le moment) · <span class="fr">-eau</span> (le bureau) · <span class="fr">-isme</span> (le tourisme) · <span class="fr">-er</span> (le boulanger)</td></tr>
+  </table>
+  <p style="font-size:.9rem;color:var(--soft)">Com exceções célebres: <span class="fr">le musée</span>, <span class="fr">le lycée</span> (-ée masc.); <span class="fr">la plage</span>, <span class="fr">la page</span>, <span class="fr">l'image</span> (-age fem.). Tendência ajuda a apostar; o artigo memorizado é que dá certeza.</p>
+
+  <h2><span class="n">§2 · número</span>O plural quase não se ouve — o artigo é que avisa</h2>
+  <p>O plural padrão acrescenta <span class="fr">-s</span> ao substantivo — <strong>mas esse <span class="fr">-s</span> é mudo.</strong> Consequência teórica importante: na fala, o substantivo singular e plural soam <em>iguais</em>. Quem marca o plural pro ouvido é o <strong>determinante</strong>.</p>
+  <div class="ex">
+    <div class="row"><span class="f fr">la maison <span class="ipa">/la mɛ.zɔ̃/</span> → les maisons <span class="ipa">/le mɛ.zɔ̃/</span></span><span class="g">o substantivo soa idêntico; só <span class="fr">la</span>→<span class="fr">les</span> muda</span></div>
+    <div class="row"><span class="f fr">un ami → des amis <span class="ipa">/de.z‿a.mi/</span></span><span class="g">aqui a liaison do <span class="fr">-s</span> de 'des' revela o plural</span></div>
+  </div>
+  <p>Plurais irregulares formam um pequeno sistema próprio: <span class="fr">-al → -aux</span> (<span class="fr">le journal → les journaux</span>), <span class="fr">-eau → -eaux</span> (<span class="fr">le bureau → les bureaux</span>), <span class="fr">-eu → -eux</span>. Mas o princípio fica: <strong>ouça o artigo, não o fim do substantivo.</strong></p>
+
+  <h2><span class="n">§3 · o coração</span>Os três tipos de artigo</h2>
+  <p>Aqui mora a arquitetura que o português não tem por inteiro. O francês <strong>obriga</strong> um determinante diante do substantivo quase sempre — e a escolha entre os três tipos carrega significado:</p>
+  <table>
+    <tr><th>Tipo</th><th>Formas</th><th>O que sinaliza</th></tr>
+    <tr><td class="term">Definido</td><td class="fr">le · la · l' · les</td><td>algo <strong>específico/conhecido</strong>, ou uma <strong>generalização</strong> (a categoria toda)</td></tr>
+    <tr><td class="term">Indefinido</td><td class="fr">un · une · des</td><td>algo <strong>contável</strong>, não específico — "um(a)", "uns/umas"</td></tr>
+    <tr><td class="term">Partitivo</td><td class="fr">du · de la · de l' · des</td><td>uma <strong>porção não contável</strong> de uma massa — "uma quantidade de"</td></tr>
+  </table>
+  <h3>O definido faz algo que o inglês não faz: generaliza</h3>
+  <div class="ex">
+    <div class="row"><span class="f fr">J'aime <u>le</u> café. <span class="ipa">/ʒɛm lə ka.fe/</span></span><span class="g">café EM GERAL (a categoria) → definido</span></div>
+    <div class="row"><span class="f fr"><u>Le</u> chat est un prédateur.</span><span class="g">o gato (a espécie, generalização)</span></div>
+  </div>
+  <h3>O partitivo: a especialidade francesa que o PT dispensa</h3>
+  <p>Quando você toma uma <em>parte</em> de algo incontável (não "um pão inteiro", mas "pão" como matéria), o francês exige o <span class="term">partitivo</span> — teoricamente, <span class="fr">de</span> + artigo definido, "uma quantidade indeterminada de":</p>
+  <div class="ex">
+    <div class="row"><span class="f fr">Je mange <u>du</u> pain. <span class="ipa">/ʒə mɑ̃ʒ dy pɛ̃/</span></span><span class="g">como [uma porção de] pão <span class="map">de+le → du</span></span></div>
+    <div class="row"><span class="f fr">Je bois <u>de l'</u>eau.</span><span class="g">bebo [uma quantidade de] água</span></div>
+    <div class="row"><span class="f fr">Tu veux <u>de la</u> viande ?</span><span class="g">quer [uma porção de] carne?</span></div>
+  </div>
+  <div class="pull warn">
+    <h4>⚠ O contraste que o brasileiro tropeça</h4>
+    O português <strong>dispensa</strong> o artigo aí: «como pão», «bebo água». O francês <strong>não pode</strong>: <span class="fr">je mange <u>du</u> pain</span>, nunca <span class="fr">je mange pain</span>. Substantivo francês quase nunca anda nu. Se é massa/incontável, o partitivo é obrigatório. Esquecer o <span class="fr">du/de la</span> é a marca nº 1 do sotaque estrangeiro na gramática.
+  </div>
+
+  <h2><span class="n">§4 · a regra do <span class="fr">de</span></span>Quando o artigo colapsa em <span class="fr">de</span> puro</h2>
+  <p>Há dois contextos em que o indefinido e o partitivo <strong>desaparecem</strong>, reduzidos a um <span class="fr">de</span> pelado. Entender isto fecha o circuito com a lição passada (o <span class="fr">en</span> substitui justamente esse <span class="fr">de</span> + substantivo).</p>
+  <h3>1. Depois de negação</h3>
+  <div class="ex">
+    <div class="row"><span class="f fr">Je mange du pain. → Je ne mange <u>pas de</u> pain.</span><span class="g">du → de (na negativa)</span></div>
+    <div class="row"><span class="f fr">J'ai une voiture. → Je n'ai <u>pas de</u> voiture.</span><span class="g">une → de</span></div>
+  </div>
+  <h3>2. Depois de expressão de quantidade</h3>
+  <div class="ex">
+    <div class="row"><span class="f fr">beaucoup <u>de</u> pain <span class="ipa">/bo.ku də pɛ̃/</span></span><span class="g">muito pão — quantidade → de puro</span></div>
+    <div class="row"><span class="f fr">un kilo <u>de</u> viande · trop <u>de</u> monde · un verre <u>d'</u>eau</span><span class="g">kilo/trop/verre = quantidades</span></div>
+  </div>
+  <div class="pull">
+    <h4>O fio com o <span class="fr">en</span></h4>
+    Lembra que <span class="fr">en</span> = "<span class="map">de + coisa</span>"? É exatamente este <span class="fr">de</span>. <span class="fr">«&nbsp;Tu veux du pain ?&nbsp;» → «&nbsp;Oui, j'<u>en</u> veux.&nbsp;»</span> (en = du pain). E <span class="fr">«&nbsp;J'en veux beaucoup.&nbsp;»</span> (en + quantidade). O grupo nominal e os pronomes são o mesmo sistema visto de dois ângulos.
+  </div>
+
+  <h2><span class="n">§5 · a órbita</span>O adjetivo concorda — e a posição importa</h2>
+  <p>O adjetivo é o satélite do substantivo: <strong>concorda em gênero e número</strong> com ele (feminino costuma somar <span class="fr">-e</span>, plural <span class="fr">-s</span>). E, ao contrário do português, a <em>posição</em> default é depois — mas com um grupo importante que vem antes.</p>
+  <div class="ex">
+    <div class="row"><span class="f fr">un vin rouge · une voiture rouge · des vins rouges</span><span class="g">cor, forma, origem… → DEPOIS do substantivo (o normal)</span></div>
+    <div class="row"><span class="f fr">une <u>grande</u> maison · un <u>beau</u> jardin · une <u>vieille</u> ville</span><span class="g">o grupo que vem ANTES</span></div>
+  </div>
+  <p>O grupo que <strong>antecede</strong> é curto e cobre <em>beleza, idade, bondade, tamanho</em> (mnemônico inglês <em>BAGS</em>): <span class="fr">beau, joli · jeune, vieux, nouveau · bon, mauvais · grand, petit, gros</span>. São os adjetivos "frequentes e curtos", sentidos como parte do bloco nominal.</p>
+  <div class="pull gold">
+    <h4>Nota de profundidade: a posição muda o sentido</h4>
+    Em alguns adjetivos, antes ou depois <strong>não é estilo — é significado</strong>:
+    <span class="fr">un <u>grand</u> homme</span> = um homem <em>notável</em> (grande figura) · <span class="fr">un homme <u>grand</u></span> = um homem <em>alto</em>.
+    <span class="fr">un <u>ancien</u> élève</span> = um <em>ex</em>-aluno · <span class="fr">un bâtiment <u>ancien</u></span> = um prédio <em>antigo</em>.
+    <span class="fr">mon <u>cher</u> ami</span> (querido) · <span class="fr">un restaurant <u>cher</u></span> (caro). Antes = sentido figurado/subjetivo; depois = sentido literal. É o sistema premiando quem entende, não quem decora.
+  </div>
+
+  <h2>Teste de raciocínio</h2>
+  <p>Em cada questão, identifique a estrutura — que tipo de artigo o sentido pede, se o <span class="fr">de</span> colapsa, como concorda/posiciona — e escolha a forma correta.</p>
+  <div class="quiz" id="quiz"></div>
+
+  <div class="src">
+    <b>Fontes pra aprofundar:</b>
+    <a href="https://www.lawlessfrench.com/grammar/definite-articles/" target="_blank">Lawless French — Articles</a> (definido / indefinido / partitivo, lado a lado);
+    <a href="https://www.lawlessfrench.com/grammar/grammatical-gender/" target="_blank">Grammatical gender</a> (e os padrões de terminação);
+    <a href="https://www.lawlessfrench.com/grammar/adjective-position/" target="_blank">Adjective position</a>.<br>
+    <span style="font-size:.85rem;color:var(--soft)">Para a teoria séria: <em>Le Bon Usage</em> (Grevisse), capítulos sobre <em>le nom</em> e <em>l'article</em>. Exercício de ouvido: num cardápio francês, conte quantos <span class="fr">du / de la / des</span> aparecem — o partitivo está em toda parte (« du poulet », « de la salade »).</span>
+  </div>
+
+  <ol class="refs" id="r-list">
+    <li>Gênero gramatical: propriedade lexical e arbitrária do substantivo; aprende-se com o artigo. Padrões de terminação dão tendência, não regra; faux amis de gênero PT↔FR (la mer / o mar, le voyage / a viagem).</li>
+    <li>Número: marca de plural <span class="fr">-s</span> majoritariamente muda; o plural é sinalizado oralmente pelo determinante (le→les, un→des) e pela liaison. Plurais irregulares -al→-aux, -eau→-eaux.</li>
+    <li>Sistema de artigos: definido (específico/genérico), indefinido (contável não-específico), partitivo (porção de massa não-contável = de + def.). Obrigatoriedade do determinante em francês, contra a omissão possível em português.</li>
+    <li>Redução à preposição <span class="fr">de</span> pura após negação e após expressão de quantidade; conexão com o pronome <span class="fr">en</span> (= de + nome).</li>
+    <li>Adjetivo: concordância em gênero/número; posição pós-nominal default, grupo antéposto (BAGS); pares com sentido dependente de posição (grand, ancien, cher, propre).</li>
+  </ol>
+
+  <footer>
+    <strong>Fundação fechada.</strong> Com o grupo nominal de pé, o próximo bloco natural é o <em>grupo verbal</em> — o sistema de tempos e modos como arquitetura (presente, o trio do passado, futuro, condicional e como se encaixam). Depois dele, o terreno da frase complexa: o <em>subjonctif</em>. Sigo nessa ordem na próxima sessão.<br><br>
+    Ancorada na sua <a href="../MISSION.md">missão</a> · anterior: <a href="0008-pronoms-personnels.html">os pronomes pessoais</a> · pronúncia: <a href="../reference/pronunciation-ipa.html">chave IPA</a>.
+  </footer>
+</div>
+
+<script>
+const QUESTIONS = [
+  {
+    q: "« Eu gosto de café » — falando do café EM GERAL (a bebida, a categoria). Qual artigo?",
+    opts: ["J'aime du café.", "J'aime le café.", "J'aime un café.", "J'aime café."],
+    correct: 1,
+    fb: "Generalização (a categoria inteira) → artigo DEFINIDO: « J'aime le café ». O partitivo 'du café' seria 'tomo um pouco de café' (porção); 'un café' seria 'um cafezinho' (a xícara)."
+  },
+  {
+    q: "« Eu como pão » (pão como matéria, uma porção — não um pão inteiro). Forma correta em francês?",
+    opts: ["Je mange pain.", "Je mange le pain.", "Je mange du pain.", "Je mange un pain."],
+    correct: 2,
+    fb: "Massa/incontável, uma porção → PARTITIVO: « Je mange du pain » (du = de+le). O francês não admite substantivo nu ('mange pain'); 'le pain' generalizaria; 'un pain' seria um pão inteiro."
+  },
+  {
+    q: "Passe para a negativa: « J'ai une voiture. »",
+    opts: ["Je n'ai pas une voiture.", "Je n'ai pas de voiture.", "Je n'ai pas voiture.", "Je n'ai pas la voiture."],
+    correct: 1,
+    fb: "Depois da negação, indefinido e partitivo colapsam em 'de' puro: « Je n'ai pas de voiture ». (Exceção: com 'être' o artigo se mantém — 'ce n'est pas une voiture' — mas com 'avoir' some.)"
+  },
+  {
+    q: "« muito vinho » — qual a forma?",
+    opts: ["beaucoup du vin", "beaucoup de vin", "beaucoup le vin", "beaucoup des vins"],
+    correct: 1,
+    fb: "Expressão de quantidade (beaucoup) → 'de' puro, sem artigo: « beaucoup de vin ». 'beaucoup du vin' é o erro clássico de quem traduz; a quantidade dissolve o artigo."
+  },
+  {
+    q: "Onde vai o adjetivo, e como concorda: «uma bela cidade» (belle = beleza)?",
+    opts: ["une ville belle", "une belle ville", "un beau ville", "une belles ville"],
+    correct: 1,
+    fb: "'beau/belle' é do grupo BAGS (beleza) → vem ANTES: « une belle ville ». E concorda com 'ville' (feminino sing.) → belle. 'une ville belle' inverteria a posição natural desse adjetivo."
+  }
+];
+const quiz = document.getElementById('quiz');
+let done = 0;
+QUESTIONS.forEach((item, qi) => {
+  const block = document.createElement('div');
+  const qp = document.createElement('p'); qp.className='q'; qp.textContent=(qi+1)+'. '+item.q; block.appendChild(qp);
+  const fb = document.createElement('p'); fb.className='fb';
+  item.opts.forEach((opt, oi) => {
+    const b = document.createElement('button'); b.className='opt'; b.textContent=opt;
+    b.onclick = () => {
+      if (b.dataset.locked) return;
+      Array.from(block.querySelectorAll('.opt')).forEach(x=>x.dataset.locked='1');
+      if (oi === item.correct){ b.classList.add('correct'); fb.textContent='✓ '+item.fb; }
+      else { b.classList.add('wrong'); block.querySelectorAll('.opt')[item.correct].classList.add('correct'); fb.textContent='✗ '+item.fb; }
+      fb.classList.add('show'); done++; tick();
+    };
+    block.appendChild(b);
+  });
+  block.appendChild(fb); quiz.appendChild(block);
+});
+const prog = document.createElement('p'); prog.className='progress'; quiz.appendChild(prog);
+function tick(){ prog.textContent = done<QUESTIONS.length ? (done+' / '+QUESTIONS.length+' respondidas') : 'Pronto. O eixo: gênero é a chave-mestra, o artigo carrega o sentido (genérico/contável/porção), e o de puro aparece na negação e na quantidade.'; }
+tick();
+</script>
+</body>
+</html>
