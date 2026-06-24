@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lição 0010 — o sistema verbal: modos, tempos e a lei dos compostos</title>
+<style>
+  :root{
+    --ink:#2b2724; --paper:#fbf7ef; --accent:#9a3b2e; --accent2:#2e5d63;
+    --rule:#d9cfc0; --soft:#6f675e; --good:#3f7d4e; --bad:#9a3b2e; --gold:#a8762e;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--paper); color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    line-height:1.62; margin:0; padding:3rem 1.2rem 5rem}
+  .wrap{max-width:42rem; margin:0 auto}
+  .kicker{font-size:.72rem; text-transform:uppercase; letter-spacing:.14em; color:var(--accent); margin:0 0 .4rem}
+  h1{font-size:1.95rem; font-weight:600; letter-spacing:-.015em; line-height:1.12; margin:0 0 .5rem}
+  .why{color:var(--soft); font-style:italic; margin:0 0 1.6rem; font-size:1.02rem}
+  h2{font-size:1.3rem; font-weight:600; margin:2.8rem 0 .4rem; letter-spacing:-.01em}
+  h2 .n{color:var(--accent); font-size:.85rem; font-weight:700; display:block; letter-spacing:.08em; text-transform:uppercase; margin-bottom:.15rem}
+  h3{font-size:1.05rem; margin:1.6rem 0 .3rem}
+  p{margin:.7rem 0}
+  .fr{font-weight:600}
+  .term{font-weight:600; color:var(--accent2)}
+  .ipa{color:var(--accent2); font-style:italic; font-family:"Gentium Plus","Charis SIL","Iowan Old Style",serif}
+  blockquote{margin:1.2rem 0; padding:.2rem 0 .2rem 1.1rem; border-left:3px solid var(--accent2); font-style:italic; color:#4a443d}
+  a{color:var(--accent)}
+  table{width:100%; border-collapse:collapse; margin:.7rem 0 1rem; font-size:.94rem}
+  th,td{text-align:left; padding:.45rem .55rem; border-bottom:1px solid var(--rule); vertical-align:top}
+  th{font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; color:var(--soft); font-weight:600}
+  td.lab{font-size:.78rem; color:var(--soft); white-space:nowrap}
+  .twin td:nth-child(2){color:var(--accent2); font-weight:600}
+  .twin td:nth-child(3){color:var(--accent); font-weight:600}
+  .pull{background:#fff; border:1px solid var(--rule); border-left:4px solid var(--accent); padding:1rem 1.2rem; border-radius:3px; margin:1.5rem 0}
+  .pull.br{border-left-color:var(--good)}
+  .pull.gold{border-left-color:var(--gold)}
+  .pull.warn{border-left-color:var(--bad)}
+  .pull h4{margin:0 0 .3rem; font-size:.95rem; text-transform:uppercase; letter-spacing:.05em; color:var(--accent)}
+  .pull.br h4{color:var(--good)} .pull.gold h4{color:var(--gold)} .pull.warn h4{color:var(--bad)}
+  .ex{background:#fff; border:1px solid var(--rule); border-radius:5px; padding:.3rem 1.1rem; margin:1.1rem 0}
+  .ex .row{display:flex; gap:1rem; padding:.55rem 0; border-bottom:1px solid var(--rule); align-items:baseline; flex-wrap:wrap}
+  .ex .row:last-child{border-bottom:none}
+  .ex .f{flex:1; min-width:13rem}
+  .ex .g{color:var(--soft); font-size:.88rem}
+  .map{font-family:ui-monospace,Menlo,monospace; font-size:.82rem; color:var(--accent2); background:#eef3f0; border-radius:3px; padding:.05rem .4rem}
+  .moods{display:grid; grid-template-columns:1fr 1fr; gap:.7rem; margin:1.2rem 0}
+  @media(max-width:560px){.moods{grid-template-columns:1fr}}
+  .mood{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:.8rem 1rem; border-top:3px solid var(--accent2)}
+  .mood h4{margin:0 0 .15rem; font-size:1rem}
+  .mood .s{font-size:.8rem; color:var(--soft); text-transform:uppercase; letter-spacing:.04em}
+  .mood p{margin:.35rem 0 0; font-size:.9rem}
+  .mood.sub{border-top-color:var(--gold)} .mood.cond{border-top-color:var(--accent)} .mood.imp{border-top-color:var(--good)}
+  .timeline{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:1.1rem .9rem; margin:1.3rem 0}
+  .tl{display:flex; align-items:stretch; gap:.3rem; overflow-x:auto; padding-bottom:.3rem}
+  .tl .cell{flex:1; min-width:6.5rem; text-align:center; padding:.5rem .3rem; border-radius:5px; background:var(--paper); border:1px solid var(--rule)}
+  .tl .cell.now{background:#eef3f0; border-color:var(--accent2)}
+  .tl .cell .tt{font-size:.66rem; text-transform:uppercase; letter-spacing:.04em; color:var(--soft); display:block; margin-bottom:.2rem}
+  .tl .cell .ff{font-weight:600; font-size:.86rem}
+  .tl .axis{font-size:.7rem; color:var(--soft); text-align:center; margin-top:.5rem; letter-spacing:.05em}
+  .quiz{background:#fff; border:1px solid var(--rule); border-radius:5px; padding:1.1rem 1.2rem; margin:1.3rem 0}
+  .quiz .q{font-weight:600; margin:0 0 .8rem}
+  .opt{display:block; width:100%; text-align:left; font:inherit; cursor:pointer; background:var(--paper);
+       border:1px solid var(--rule); border-radius:4px; padding:.55rem .8rem; margin:.4rem 0; transition:.15s}
+  .opt:hover{border-color:var(--accent2)}
+  .opt.correct{background:#eaf3ec; border-color:var(--good); color:var(--good); font-weight:600}
+  .opt.wrong{background:#f6ebe9; border-color:var(--bad); color:var(--bad)}
+  .fb{font-size:.92rem; margin:.6rem 0 0; min-height:1.1rem; color:var(--soft)}
+  .fb.show{color:var(--ink)}
+  .progress{font-size:.78rem; color:var(--soft); text-transform:uppercase; letter-spacing:.08em; margin-top:.4rem}
+  .src{background:#f3ede2; border-radius:5px; padding:1rem 1.2rem; margin:2.2rem 0; font-size:.95rem}
+  .src b{color:var(--accent)}
+  footer{margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); font-size:.88rem; color:var(--soft)}
+  .refs{font-size:.8rem; color:var(--soft); margin-top:2rem}
+  .refs li{margin:.25rem 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Lição 0010 · Gramática-arquitetura · teoria</p>
+  <h1>O sistema verbal — modos, tempos, e a lei dos compostos</h1>
+  <p class="why">Você já viu peças soltas do verbo: o presente, o par <span class="fr">imparfait</span>/<span class="fr">passé composé</span>, o futuro próximo, o <span class="fr">je voudrais</span>. Agora a gente monta o <strong>mapa inteiro</strong> e descobre que não são dezenas de tempos pra decorar — é um sistema pequeno, regido por poucas leis. A mais bonita: <strong>uma única regra gera toda a metade "composta" do sistema</strong>. Quando ela cai a ficha, metade dos tempos do francês deixa de ser memorização e vira dedução.</p>
+
+  <p style="font-size:.9rem;color:var(--soft);background:#f3ede2;border-radius:4px;padding:.7rem .9rem;margin:0 0 2rem">📣 <strong>Pronúncia:</strong> frases-alvo com <span class="ipa">/IPA/</span>. Conjugação verbo-a-verbo (radicais, terminações): <a href="../reference/verb-conjugations.html">cartão de conjugações</a>.</p>
+
+  <h2><span class="n">§1 · o que a forma carrega</span>Um verbo conjugado é um pacote de quatro informações</h2>
+  <p>Antes de nomear tempos, entenda o que uma forma como <span class="fr">nous mangerions</span> <em>codifica</em> de uma vez só. Toda forma verbal empacota quatro camadas:</p>
+  <table>
+    <tr><th>Camada</th><th>Responde</th><th>Em <span class="fr">mangerions</span></th></tr>
+    <tr><td class="term">Pessoa / número</td><td>quem?</td><td>1ª pessoa plural (nous)</td></tr>
+    <tr><td class="term">Tempo</td><td>quando? (passado/presente/futuro)</td><td>eixo do futuro/irreal</td></tr>
+    <tr><td class="term">Aspecto</td><td>como a ação ocupa o tempo? (pontual? em curso? concluída?)</td><td>não-concluída</td></tr>
+    <tr><td class="term">Modo</td><td>qual a postura do falante diante do real?</td><td>condicional (hipótese)</td></tr>
+  </table>
+  <p>O português faz exatamente o mesmo empacotamento — por isso você já tem a intuição. A arquitetura abaixo é só organizar essas quatro camadas.</p>
+
+  <h2><span class="n">§2 · a postura</span>Os quatro modos — como o falante se posiciona diante do real</h2>
+  <p>O <span class="term">modo</span> é o andar mais alto da arquitetura: ele diz <em>que relação</em> a frase tem com a realidade. São quatro, e o português tem os quatro — coloco o paralelo:</p>
+  <div class="moods">
+    <div class="mood">
+      <h4>Indicatif</h4>
+      <div class="s">o real, o afirmado</div>
+      <p>Fatos, o que é/foi/será. <span class="fr">Je mange. Il pleut.</span> <br><em>PT: indicativo (como, chove).</em></p>
+    </div>
+    <div class="mood sub">
+      <h4>Subjonctif</h4>
+      <div class="s">o não-afirmado, o subjetivo</div>
+      <p>Desejo, dúvida, emoção, necessidade — visto pelo filtro do sujeito. <span class="fr">Il faut que je <u>parte</u>.</span> <br><em>PT: subjuntivo (que eu parta). Lição própria à frente.</em></p>
+    </div>
+    <div class="mood cond">
+      <h4>Conditionnel</h4>
+      <div class="s">o hipotético, o condicionado</div>
+      <p>O que aconteceria <em>se</em>; também a cortesia. <span class="fr">Je <u>voudrais</u>… Je voyagerais.</span> <br><em>PT: futuro do pretérito (eu viajaria).</em></p>
+    </div>
+    <div class="mood imp">
+      <h4>Impératif</h4>
+      <div class="s">a ordem, o pedido direto</div>
+      <p>Mandar, instruir. <span class="fr">Mange ! Allons-y !</span> <br><em>PT: imperativo (come!).</em></p>
+    </div>
+  </div>
+  <p>Dentro de cada modo há tempos. O grosso da vida acontece no <strong>indicativo</strong> — é onde mora o eixo passado–presente–futuro. Vamos abri-lo.</p>
+
+  <h2><span class="n">§3 · a linha do tempo</span>O indicativo como eixo — e o "passado do passado"</h2>
+  <p>Os tempos do indicativo se ordenam numa linha. Você já conhece o centro (o trio <span class="fr">imparfait</span>/<span class="fr">passé composé</span> e o presente); o sistema só estende para os extremos com os tempos <em>anteriores</em>:</p>
+  <div class="timeline">
+    <div class="tl">
+      <div class="cell"><span class="tt">passado do passado</span><span class="ff">plus-que-parfait</span><br><span class="ipa" style="font-size:.78rem">j'avais mangé</span></div>
+      <div class="cell"><span class="tt">o passado</span><span class="ff">PC / imparfait</span><br><span class="ipa" style="font-size:.78rem">j'ai mangé · je mangeais</span></div>
+      <div class="cell now"><span class="tt">agora</span><span class="ff">présent</span><br><span class="ipa" style="font-size:.78rem">je mange</span></div>
+      <div class="cell"><span class="tt">o futuro</span><span class="ff">futur</span><br><span class="ipa" style="font-size:.78rem">je mangerai</span></div>
+      <div class="cell"><span class="tt">futuro anterior</span><span class="ff">futur antérieur</span><br><span class="ipa" style="font-size:.78rem">j'aurai mangé</span></div>
+    </div>
+    <div class="axis">◄ antes &nbsp;·&nbsp; depois ►</div>
+  </div>
+  <p>O único tempo novo de verdade aqui é o <span class="term">plus-que-parfait</span> — "o passado anterior a outro passado". Ele é o seu <span class="fr">imparfait</span>/<span class="fr">passé composé</span> recuado mais um degrau:</p>
+  <div class="ex">
+    <div class="row"><span class="f fr">Quand je suis arrivé, il <u>était</u> déjà <u>parti</u>. <span class="ipa">/il e.tɛ de.ʒa paʁ.ti/</span></span><span class="g">ele já tinha ido (antes de eu chegar) → plus-que-parfait</span></div>
+  </div>
+  <p style="font-size:.9rem;color:var(--soft)">PT idêntico: "ele já <strong>tinha partido</strong>" (mais-que-perfeito composto). Mesmo recuo, mesma lógica.</p>
+
+  <h2><span class="n">§4 · a lei-mestra</span>Toda a metade composta vem de uma regra só</h2>
+  <p>Aqui está o coração da lição, a ideia que enxuga o sistema. Os tempos se dividem em <strong>simples</strong> (uma palavra: <span class="fr">je mange</span>) e <strong>compostos</strong> (duas: auxiliar + particípio: <span class="fr">j'ai mangé</span>). E a regra que fabrica <em>todo</em> tempo composto é uma só:</p>
+  <div class="pull gold">
+    <h4>A lei da composição</h4>
+    <strong>Tempo composto = o auxiliar (<span class="fr">avoir</span>/<span class="fr">être</span>) conjugado num tempo simples + o particípio passado.</strong><br>
+    O <em>auxiliar</em> carrega o tempo e o modo; o <em>particípio</em> fica fixo. Troque o tempo do auxiliar e você gera o composto correspondente. Cada tempo simples tem, assim, um <strong>gêmeo composto</strong> que significa "a versão <em>concluída / anterior</em>" dele.
+  </div>
+  <table class="twin">
+    <tr><th>Tempo simples (auxiliar nesse tempo)</th><th>→ gêmeo composto</th><th>Exemplo</th></tr>
+    <tr><td class="lab">présent (j'ai)</td><td>passé composé</td><td class="fr">j'ai mangé</td></tr>
+    <tr><td class="lab">imparfait (j'avais)</td><td>plus-que-parfait</td><td class="fr">j'avais mangé</td></tr>
+    <tr><td class="lab">futur (j'aurai)</td><td>futur antérieur</td><td class="fr">j'aurai mangé</td></tr>
+    <tr><td class="lab">conditionnel (j'aurais)</td><td>conditionnel passé</td><td class="fr">j'aurais mangé</td></tr>
+    <tr><td class="lab">subjonctif (que j'aie)</td><td>subjonctif passé</td><td class="fr">que j'aie mangé</td></tr>
+  </table>
+  <p>Leia a tabela como uma máquina: <strong>aprenda a conjugar só <span class="fr">avoir</span> e <span class="fr">être</span> nos tempos simples</strong>, cole o particípio, e você fala <em>cinco</em> tempos compostos sem decorar nenhum separadamente. (Tudo que você viu na L0008 sobre escolha de auxiliar e concordância do particípio se aplica aqui — é o mesmo particípio.)</p>
+
+  <h2><span class="n">§5 · o condicional</span>Formação lógica e seus dois usos</h2>
+  <p>O <span class="term">conditionnel</span> parece um bicho novo, mas é uma colagem de duas coisas que você já tem: <strong>o radical do futuro + as terminações do imparfait</strong> (<span class="fr">-ais, -ais, -ait, -ions, -iez, -aient</span>).</p>
+  <div class="ex">
+    <div class="row"><span class="f fr">futur: je manger<u>ai</u> → cond.: je manger<u>ais</u> <span class="ipa">/ʒə mɑ̃.ʒə.ʁɛ/</span></span><span class="g">radical do futuro (manger-) + terminação do imparfait (-ais)</span></div>
+  </div>
+  <p>E ele serve a dois usos — os dois você já encontrou sem saber o nome:</p>
+  <div class="ex">
+    <div class="row"><span class="f fr">1. Cortesia: Je <u>voudrais</u> un café. Tu <u>pourrais</u> m'aider ?</span><span class="g">amacia o pedido ("eu queria", "você poderia")</span></div>
+    <div class="row"><span class="f fr">2. Hipótese: Si j'avais le temps, je <u>voyagerais</u>.</span><span class="g">o que aconteceria SE algo fosse o caso</span></div>
+  </div>
+  <div class="pull warn">
+    <h4>⚠ A regra de ouro do <span class="fr">si</span> (e o faux ami do português)</h4>
+    Depois de <span class="fr">si</span> (se), <strong>nunca</strong> vai o condicional. O condicional fica na oração <em>principal</em>; o <span class="fr">si</span> leva o indicativo. Três níveis de hipótese, em concordância fixa:
+    <table style="margin:.6rem 0 0">
+      <tr><td class="lab">real / provável</td><td class="fr">Si tu <u>viens</u> (présent), on <u>ira</u> (futur).</td></tr>
+      <tr><td class="lab">irreal do presente</td><td class="fr">Si tu <u>venais</u> (imparfait), on <u>irait</u> (cond. présent).</td></tr>
+      <tr><td class="lab">irreal do passado</td><td class="fr">Si tu <u>étais venu</u> (plus-que-pf.), on <u>serait allés</u> (cond. passé).</td></tr>
+    </table>
+    <p style="margin:.5rem 0 0">O brasileiro tropeça aqui: o PT põe <em>subjuntivo</em> no "se" ("Se eu <strong>tivesse</strong> tempo…"), mas o francês põe <strong>imparfait do indicativo</strong>: <span class="fr">Si j'<u>avais</u> le temps…</span> — não <span class="fr">si j'aurais</span>, não <span class="fr">si j'eusse</span>. <strong>«&nbsp;Si&nbsp;» + conditionnel = erro clássico.</strong></p>
+  </div>
+
+  <h2>Teste de raciocínio</h2>
+  <p>Cada questão testa uma lei do sistema — a composição, a linha do tempo, o modo, a concordância do <span class="fr">si</span>. Identifique a estrutura antes de escolher.</p>
+  <div class="quiz" id="quiz"></div>
+
+  <div class="src">
+    <b>Fontes pra aprofundar:</b>
+    <a href="https://www.lawlessfrench.com/grammar/verb-timeline/" target="_blank">Lawless French — verb timeline / tenses & moods</a>;
+    <a href="https://www.lawlessfrench.com/grammar/si-clauses/" target="_blank">Si clauses (les propositions conditionnelles)</a>;
+    <a href="https://www.lawlessfrench.com/grammar/the-conditional/" target="_blank">Le conditionnel</a>.<br>
+    <span style="font-size:.85rem;color:var(--soft)">Teoria séria: <em>Le Bon Usage</em> (Grevisse), parte sobre <em>le verbe</em> — modos e tempos. Para conjugar qualquer verbo em qualquer tempo: <a href="https://conjugueur.reverso.net" target="_blank">Reverso Conjugueur</a> (e o nosso <a href="../reference/verb-conjugations.html">cartão</a> pros essenciais).</span>
+  </div>
+
+  <ol class="refs" id="r-list">
+    <li>A forma verbal codifica pessoa/número, tempo, aspecto e modo — empacotamento paralelo ao português.</li>
+    <li>Quatro modos (postura diante do real): indicatif (afirmado), subjonctif (não-afirmado/subjetivo), conditionnel (hipotético), impératif (ordem). Correspondências PT: indicativo, subjuntivo, futuro do pretérito, imperativo.</li>
+    <li>Linha do tempo do indicativo, com os tempos anteriores: plus-que-parfait (passado do passado), futur antérieur (futuro anterior).</li>
+    <li>Lei da composição: tempo composto = auxiliar (avoir/être) num tempo simples + particípio passado; cada simples tem um gêmeo composto (présent→PC, imparfait→plus-que-pf., futur→futur ant., cond.→cond. passé, subj.→subj. passé).</li>
+    <li>Conditionnel = radical do futuro + terminações do imparfait; usos de cortesia e de hipótese. Concordância do si: si+présent→futur; si+imparfait→cond. présent; si+plus-que-pf.→cond. passé. Si nunca rege conditionnel (faux ami: PT usa subjuntivo no "se", FR usa imparfait do indicativo).</li>
+  </ol>
+
+  <footer>
+    <strong>Metade do sistema virou dedução.</strong> Restou o modo que ainda não abrimos: o <em>subjonctif</em> — a gramática da subjetividade (quando o francês exige que você saia do indicativo, os gatilhos, a formação). É a próxima na sequência. Depois dele, a frase complexa fecha o arco.<br><br>
+    Ancorada na sua <a href="../MISSION.md">missão</a> · anterior: <a href="0009-groupe-nominal.html">o grupo nominal</a> · conjugações: <a href="../reference/verb-conjugations.html">cartão</a>.
+  </footer>
+</div>
+
+<script>
+const QUESTIONS = [
+  {
+    q: "Pela lei da composição, o plus-que-parfait (o 'passado do passado') de « j'ai mangé » é:",
+    opts: ["j'aurais mangé", "j'avais mangé", "je mangeais", "j'ai eu mangé"],
+    correct: 1,
+    fb: "Composto = auxiliar num tempo simples + particípio. O plus-que-parfait usa o auxiliar no IMPARFAIT: avais + mangé → « j'avais mangé ». 'j'aurais mangé' é condicional passado; 'je mangeais' é imparfait simples."
+  },
+  {
+    q: "« Si je ___ riche, je voyagerais partout. » (hipótese irreal do presente) — o que entra depois do 'si'?",
+    opts: ["si je serais", "si je suis", "si j'étais", "si je serai"],
+    correct: 2,
+    fb: "Regra de ouro: depois de 'si' NUNCA vai o condicional. Hipótese irreal do presente = si + IMPARFAIT → condicional na principal: « Si j'étais riche, je voyagerais ». 'si je serais' é o erro clássico (e o que o subjuntivo do PT induz)."
+  },
+  {
+    q: "« Je voudrais un café, s'il vous plaît. » — que modo é « voudrais », e por quê?",
+    opts: ["indicativo presente (fato)", "condicional (cortesia)", "subjuntivo (desejo)", "imperativo (ordem)"],
+    correct: 1,
+    fb: "Conditionnel de cortesia: amacia o pedido — 'eu queria' em vez do seco 'je veux'. É um dos dois usos do condicional (o outro é a hipótese)."
+  },
+  {
+    q: "« Quand j'aurai fini le travail, je sortirai. » — o que o futur antérieur (« aurai fini ») expressa?",
+    opts: ["um passado concluído", "uma ação futura ANTERIOR a outra ação futura", "uma ordem", "uma hipótese irreal"],
+    correct: 1,
+    fb: "Futur antérieur = composto do futuro (aux no futur + particípio) = anterioridade no futuro: 'quando eu TIVER terminado' (primeiro termino, depois saio). O composto sempre marca a ação concluída/anterior."
+  },
+  {
+    q: "Português: « Se eu tivesse dinheiro, eu compraria. » O « tivesse » (subjuntivo em PT) vira o quê no francês, depois do « si »?",
+    opts: ["si j'aurais de l'argent", "si j'avais de l'argent", "si j'aie de l'argent", "si j'eusse de l'argent"],
+    correct: 1,
+    fb: "Faux ami estrutural: o PT põe subjuntivo no 'se', mas o francês põe IMPARFAIT DO INDICATIVO no 'si': « Si j'avais de l'argent, j'achèterais ». Nada de condicional nem subjuntivo depois de 'si'."
+  }
+];
+const quiz = document.getElementById('quiz');
+let done = 0;
+QUESTIONS.forEach((item, qi) => {
+  const block = document.createElement('div');
+  const qp = document.createElement('p'); qp.className='q'; qp.textContent=(qi+1)+'. '+item.q; block.appendChild(qp);
+  const fb = document.createElement('p'); fb.className='fb';
+  item.opts.forEach((opt, oi) => {
+    const b = document.createElement('button'); b.className='opt'; b.textContent=opt;
+    b.onclick = () => {
+      if (b.dataset.locked) return;
+      Array.from(block.querySelectorAll('.opt')).forEach(x=>x.dataset.locked='1');
+      if (oi === item.correct){ b.classList.add('correct'); fb.textContent='✓ '+item.fb; }
+      else { b.classList.add('wrong'); block.querySelectorAll('.opt')[item.correct].classList.add('correct'); fb.textContent='✗ '+item.fb; }
+      fb.classList.add('show'); done++; tick();
+    };
+    block.appendChild(b);
+  });
+  block.appendChild(fb); quiz.appendChild(block);
+});
+const prog = document.createElement('p'); prog.className='progress'; quiz.appendChild(prog);
+function tick(){ prog.textContent = done<QUESTIONS.length ? (done+' / '+QUESTIONS.length+' respondidas') : 'Pronto. O eixo: modo = postura; a linha do tempo se estende com os anteriores; e UM auxiliar + particípio gera todos os compostos.'; }
+tick();
+</script>
+</body>
+</html>
